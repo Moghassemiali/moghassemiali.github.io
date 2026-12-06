@@ -5,7 +5,7 @@ author_profile: true
 ---
 ------
 
-- **[December 3-4, 2026]** Attended the Office of Naval Research (ONR) Electric Ship Research and Development Consortium (ESRDC) annual meeting and visited the Center for Advanced Power Systems (CAPS) at Florida State University (FSU), Tallahassee, FL.
+- **[December 3-4, 2026]** Attended the Office of Naval Research (ONR) Electric Ship Research and Development Consortium (ESRDC) annual research meeting and visited the Center for Advanced Power Systems (CAPS) at Florida State University (FSU), Tallahassee, FL.
 
 - **[December 1-3, 2026]** Attended the Office of Naval Research (ONR) Power Distribution, Control, and Resiliency (PDC&R) S&T program review meeting at the Center for Advanced Power Systems (CAPS) at Florida State University (FSU), Tallahassee, FL.
 
