@@ -160,6 +160,20 @@
     - file: /images/gallery/ONR_Meeting_2023_3.jpg
       caption: "Dinner with RT-COOLs"
 
+- title: "IEEE ITEC 2024"
+  place: "Rosemont, IL"
+  date: "June 2024"
+  note: "Presented our papers at 2024 IEEE Transportation Electrification Conference and Expo (ITEC)."
+  photos:
+    - file: /images/gallery/ITEC_2024_1.jpg
+      caption: "Poster presentation at ITEC 2024"
+    - file: /images/gallery/ITEC_2024_2.jpg
+      caption: "Poster presentation at ITEC 2024"
+    - file: /images/gallery/ITEC_2024_3.jpg
+      caption: "Poster presentation at ITEC 2024"
+    - file: /images/gallery/ITEC_2024_4.jpg
+      caption: "Lecture presentation at ITEC 2024"
+  
 - title: "IEEE ESTS 2023"
   place: "Old Town Alexandria, VA"
   date: "August 2023"
