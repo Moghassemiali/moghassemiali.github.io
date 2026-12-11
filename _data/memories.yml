@@ -99,7 +99,7 @@
     - file: /images/gallery/RTCOOL_Gathering_2025_1.jpg
       caption: "Lunch with the RT-COOLs"
     - file: /images/gallery/RTCOOL_Gathering_2025_2.jpg
-      caption: "Dr. Edrington's birhtday - dinner with the RT-COOLs"
+      caption: "Dr. Edrington's birhtday - dinner at with the RT-COOLs"
     - file: /images/gallery/RTCOOL_Gathering_2023_1.jpg
       caption: "Dr. Papari's birhtday - potluck with the RT-COOLs"
 
@@ -147,3 +147,12 @@
   photos:
     - file: /images/gallery/PhD_Defence_2025.jpg
       caption: "After my final Ph.D. defense"
+
+- title: "VIPR-GS Annual Meeting"
+  place: "Department of Automotive Engineering, Clemson University, Greenville, SC"
+  date: "March 2023"
+  photos:
+    - file: /images/gallery/VIPRGS_Meeting_2023_1.jpg
+      caption: "Going crazy during the break"
+    - file: /images/gallery/VIPRGS_Meeting_2023_2.jpg
+      caption: "RT-COOL and SEAL presentation"
