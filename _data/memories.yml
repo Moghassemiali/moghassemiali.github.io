@@ -10,6 +10,13 @@
 #     - file: /images/gallery/ECCE_2025_1.jpeg
 #       caption: "Short caption"           # optional
 
+- title: "ELECENG 362 - Electromechanical Energy Conversion"
+  place: "Lubar Hall, University of Wisconsin-Milwaukee, Milwaukee, WI"
+  date: "Fall 2026"
+  photos:
+    - file: /images/gallery/ELECENG362_Fall26_2026.jpeg
+      caption: "ELECENG 362 class, Fall '26"
+
 - title: "GRAPES Fall IAB Meeting"
   place: "Fayetteville, AR"
   date: "November 2026"
