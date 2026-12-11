@@ -37,7 +37,7 @@
   date: "May 2026"
   photos:
     - file: /images/gallery/G&W_Visit_2026.jpeg
-      caption: "Our team at G&W Electric"
+      caption: "SEES team at G&W Electric"
 
 - title: "ELECENG 362 - Electromechanical Energy Conversion"
   place: "Lubar Hall, University of Wisconsin-Milwaukee, Milwaukee, WI"
@@ -51,7 +51,7 @@
   date: "May 2026"
   photos:
     - file: /images/gallery/Eaton_Visit_2026.jpg
-      caption: "Touring the lab at Eaton"
+      caption: "Touring the lab with SEES team at Eaton"
 
 - title: "GRAPES Fall IAB Meeting"
   place: "Fayetteville, AR"
@@ -80,7 +80,7 @@
     - file: /images/gallery/UWM_Navy_Admiral_Visit_2025_1.jpg
       caption: "Navy visit to our lab"
     - file: /images/gallery/UWM_Navy_Admiral_Visit_2025_2.png
-      caption: "With the team"
+      caption: "With the SEES team"
 
 - title: "IEEE ESTS 2025"
   place: "Old Town Alexandria, VA"
@@ -90,16 +90,16 @@
     - file: /images/gallery/ESTS_2025_1.jpg
       caption: "Presenting at ESTS 2025"
     - file: /images/gallery/ESTS_2025_2.jpg
-      caption: "At the symposium"
+      caption: "At ESTS 2025"
 
-- title: "RT-COOL Lab Gatherings"
+- title: "RT-COOLs Gatherings"
   place: "Clemson University, Clemson, SC"
   date: "2025"
   photos:
     - file: /images/gallery/RTCOOL_Gathering_2025_1.jpg
-      caption: "Dinner with the RT-COOL lab"
+      caption: "Lunch with the RT-COOLs"
     - file: /images/gallery/RTCOOL_Gathering_2025_2.jpg
-      caption: "RT-COOL lab lunch"
+      caption: "Dinner with the RT-COOLs"
 
 - title: "Doctoral Hooding Ceremony"
   place: "Littlejohn Coliseum, Clemson University, Clemson, SC"
@@ -108,7 +108,7 @@
     - file: /images/gallery/Doctoral_Hooding_2025_2.jpg
       caption: "Graduation photo"
     - file: /images/gallery/Doctoral_Hooding_2025_3.jpg
-      caption: "Graduation photo with Dr. Edrington"
+      caption: "Graduation photo"
     - file: /images/gallery/Doctoral_Hooding_2025_5.jpg
       caption: "Waiting with the graduating class"
     - file: /images/gallery/Doctoral_Hooding_2025_1.jpg
@@ -136,6 +136,7 @@
     - file: /images/gallery/Award_ECE_2025_2.jpg
       caption: "2025 ECE student award winners"
     - file: /images/gallery/Award_ECE_2025_3.jpg
+      caption: "After the ECE awards ceremony"
 
 - title: "Ph.D. Defense"
   place: "Holcombe Department of Electrical and Computer Engineering, Clemson University, Clemson, SC"
