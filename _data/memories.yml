@@ -148,6 +148,16 @@
     - file: /images/gallery/PhD_Defence_2025.jpg
       caption: "After my final Ph.D. defense"
 
+- title: "IEEE ESTS 2023"
+  place: "Old Town Alexandria, VA"
+  date: "August 2023"
+  note: "Presented my paper at the 2023 IEEE Electric Ship Technologies Symposium (ESTS)."
+  photos:
+    - file: /images/gallery/ESTS_2023_1.jpg
+      caption: "At ESTS 2023"
+    - file: /images/gallery/ESTS_2023_2.jpg
+      caption: "Presenting at ESTS 2023"
+  
 - title: "VIPR-GS Annual Meeting"
   place: "Clemson University’s International Center for Automotive Research (CU-ICAR), Clemson University, Greenville, SC"
   date: "March 2023"
