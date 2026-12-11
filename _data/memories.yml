@@ -22,9 +22,11 @@
   date: "November 2026"
   note: "GRAPES Fall IAB meeting."
   photos:
-    - file: /images/gallery/GRAPES_IABMeeting_2026.jpg
+    - file: /images/gallery/GRAPES_IABMeeting_2026_1.jpg
       caption: "GRAPES IAB meeting attendees"
- 
+    - file: /images/gallery/GRAPES_IABMeeting_2026_2.jpg
+      caption: "Dr. Cuzner presenting our research"
+      
 - title: "UWM Employee Excellence Awards Ceremony"
   place: "UWM Student Union Ballroom, Milwaukee, WI"
   date: "October 2026"
@@ -36,8 +38,10 @@
   place: "Bolingbrook, IL"
   date: "May 2026"
   photos:
-    - file: /images/gallery/G&W_Visit_2026.jpeg
+    - file: /images/gallery/G&W_Visit_2026_1.jpeg
       caption: "SEES team at G&W Electric"
+    - file: /images/gallery/G&W_Visit_2026_2.jpeg
+      caption: "SEES team meets G&W Electric team"
 
 - title: "ELECENG 362 - Electromechanical Energy Conversion"
   place: "Lubar Hall, University of Wisconsin-Milwaukee, Milwaukee, WI"
@@ -90,6 +94,8 @@
     - file: /images/gallery/ESTS_2025_1.jpg
       caption: "Presenting at ESTS 2025"
     - file: /images/gallery/ESTS_2025_2.jpg
+      caption: "At ESTS 2025"
+    - file: /images/gallery/ESTS_2025_3.jpg
       caption: "At ESTS 2025"
 
 - title: "RT-COOLs Gatherings"
@@ -160,6 +166,14 @@
     - file: /images/gallery/ONR_Meeting_2023_3.jpg
       caption: "Dinner with RT-COOLs"
 
+- title: "IEEE ICDCM 2024"
+  place: "Columbia, SC"
+  date: "August 2024"
+  note: "Presented our papers at 2024 IEEE International Conference on DC Microgrids (ICDCM)."
+  photos:
+    - file: /images/gallery/ICDCM_2024.jpg
+      caption: "Lecture presentation at ICDCM 2024"
+      
 - title: "IEEE ITEC 2024"
   place: "Rosemont, IL"
   date: "June 2024"
