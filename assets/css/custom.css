@@ -193,5 +193,5 @@ html[data-theme="dark"] .home { --home-navy: #8fc1ff; --home-soft: rgba(30,144,2
 
 /* ===================== Research page ===================== */
 .research-box { background: #f3f8ff; border: 1px solid #d9e9ff; border-radius: 10px; padding: 0.9em 1.2em; margin: 1em 0 1.5em; }
-.research-box ol { margin: 0; }
+.research-box ol { margin: 0.4em 0 0; }
 html[data-theme="dark"] .research-box { background: rgba(30,144,255,0.08); border-color: rgba(143,193,255,0.25); }
