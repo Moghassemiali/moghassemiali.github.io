@@ -163,6 +163,7 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/CVold
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
