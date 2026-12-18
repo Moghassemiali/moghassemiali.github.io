@@ -35,3 +35,4 @@ author_profile: true
 - Teaching Assistant -- Electric Circuits II -- Undergraduate -- 3 Credits
 - Teaching Assistant -- Power Electronics -- Graduate -- 3 Credits
 - Teaching Assistant -- Advanced Power Systems Operation -- Graduate -- 3 Credits
+- Teaching Assistant -- Power System Planning
