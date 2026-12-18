@@ -32,13 +32,13 @@ Electrified ships, aircraft, and ground vehicles demand converters that deliver 
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">All-electric ships and PEBBs</span>
 
-My Ph.D. research at Clemson's Real-Time COntrols and Optimization Laboratory (RT-COOL), under the supervision of Dr. Christopher Edrington, addressed this challenge for Modular Multilevel Converter (MMC)-based **Power Electronics Building Blocks (PEBBs)** in all-electric ships. I developed an improved nearest level control for PEBB-based MMCs, finite control set model predictive control for electro-thermal management, active thermal control with power-module health monitoring, and a real-time framework that couples electro-thermal management with data-driven degradation forecasting, building on two comprehensive reviews of converter thermal management.
+My Ph.D. research at Clemson addressed this challenge for Modular Multilevel Converter (MMC)-based **Power Electronics Building Blocks (PEBBs)** in all-electric ships. I developed an improved nearest level control for PEBB-based MMCs, finite control set model predictive control for electro-thermal management, active thermal control with power-module health monitoring, and a real-time framework that couples electro-thermal management with data-driven degradation forecasting, building on two comprehensive reviews of converter thermal management.
 
 I also led the design, prototyping, and validation of a propulsion test bed: a dual-PMSM dynamometer (10 kW and 12 kW) with a digital torque transducer, and a 10 kW SiC-MOSFET three-level NPC inverter with air and liquid cooling, validated through CHiL on dSPACE and OPAL-RT platforms.
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">Vehicle electrification</span>
 
-With RT-COOL colleagues, I worked on vehicle electrification, including:
+At Clemson, I also worked on vehicle electrification, including:
 - battery degradation of plug-in hybrid vehicles during vehicle-to-grid (V2G) operation;
 - a real-time prognostic-based control framework for hybrid electric vehicles, which received the **2026 Typhoon HiL Best Paper Award**;
 - degradation abatement and dual energy management for hybrid electric vehicles;
@@ -48,7 +48,7 @@ With RT-COOL colleagues, I worked on vehicle electrification, including:
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">System-level Navy power and energy systems</span>
 
-At UW–Milwaukee's Center for Sustainable Electrical Energy Systems (SEES), working with Dr. Robert Cuzner, I extended this work from components to **system-level design of Navy integrated power and energy systems**, contributing to Office of Naval Research (ONR) programs on Power Distribution Control and Resilience (PDC&R), the Navy Integrated Power and Energy Corridor (NiPEC), and shipboard battery energy storage sizing (PETTIS). Current work includes system-level multi-objective optimization linking equipment technology and connection variables, and CHiL-based reduced-order ship-scale models. Recent results include fault-tolerant MMC operation for shipboard drives, graph-theory-based survivability of integrated power architectures, machine-learning fault detection for battery storage, and electro-thermal stress of MMCs under subsynchronous oscillation.
+At UWM, I extended this work from components to **system-level design of Navy integrated power and energy systems**, contributing to Office of Naval Research (ONR) programs on Power Distribution Control and Resilience (PDC&R), the Navy Integrated Power and Energy Corridor (NiPEC), and shipboard battery energy storage sizing (PETTIS). Current work includes system-level multi-objective optimization linking equipment technology and connection variables, and CHiL-based reduced-order ship-scale models. Recent results include fault-tolerant MMC operation for shipboard drives, graph-theory-based survivability of integrated power architectures, machine-learning fault detection for battery storage, and electro-thermal stress of MMCs under subsynchronous oscillation.
 
 **Future directions:**
 - **Mission-aware, self-protecting PEBBs and MMCs** that combine thermal-aware control, AI/ML-based health prognostics, and digital-twin visualization for predictive maintenance;
@@ -66,7 +66,7 @@ My research in this area began during my B.Sc. and M.Sc. studies with inverter-b
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">Microgrids and inverter-dominated grids</span>
 
-At Clemson's RT-COOL, I contributed to microgrid research spanning optimization-method benchmarking for hybrid AC–DC microgrids, heuristic evolutionary optimization of renewable-based microgrids, deep reinforcement learning for real-time DC microgrid energy management, real-time battery state-of-health prediction, intelligent energy management of maritime microgrids, and delay compensation for distributed real-time co-simulation of power systems.
+At Clemson, I contributed to microgrid research spanning optimization-method benchmarking for hybrid AC–DC microgrids, heuristic evolutionary optimization of renewable-based microgrids, deep reinforcement learning for real-time DC microgrid energy management, real-time battery state-of-health prediction, intelligent energy management of maritime microgrids, and delay compensation for distributed real-time co-simulation of power systems.
 
 More recently, I have studied subsynchronous oscillation in grid-forming MMC-HVDC links of offshore wind farms and digital twins that help inverter-based resources recover from faults in nanogrids. Current work includes power quality assessment of power systems with large penetration of IBRs, and a medium-voltage grid-edge controller to support distribution and transmission resiliency.
 
@@ -80,7 +80,7 @@ More recently, I have studied subsynchronous oscillation in grid-forming MMC-HVD
 
 AI data centers are becoming some of the largest and fastest-growing loads on the grid, with rack power densities rising sharply and new medium-voltage and high-voltage DC distribution architectures emerging. These facilities need power delivery that is efficient, compact, reliable, and grid-friendly.
 
-This emerging thrust builds directly on my digital-engineering work at UW–Milwaukee, including the **Virtual Prototyping Process (VPP)**, a metaheuristic methodology for power electronics sizing and arrangement. The VPP includes magnetic equivalent circuit (MEC) and thermal equivalent circuit (TEC) models for inductor and magnetics design, based on the multi-objective design approach in Prof. Scott Sudhoff's *Power Magnetic Devices*. I have also applied metaheuristic optimization to conducted electromagnetic interference (EMI) filters for advanced inverter topologies. I am now extending this work toward AI-driven, grid-aware data center power delivery, combining electro-thermal-physical modeling, AI-assisted control, and multi-objective optimization of converters and magnetics, and toward MMC-based solid-state transformers for AI data centers.
+This emerging thrust builds directly on my digital-engineering work at UWM, including the **Virtual Prototyping Process (VPP)**, a metaheuristic methodology for power electronics sizing and arrangement. The VPP includes magnetic equivalent circuit (MEC) and thermal equivalent circuit (TEC) models for inductor and magnetics design, based on a multi-objective design approach. I have also applied metaheuristic optimization to conducted electromagnetic interference (EMI) filters for advanced inverter topologies. I am now extending this work toward AI-driven, grid-aware data center power delivery, combining electro-thermal-physical modeling, AI-assisted control, and multi-objective optimization of converters and magnetics, and toward MMC-based solid-state transformers for AI data centers.
 
 **Future directions:**
 - **Solid-state transformers and medium-voltage-to-DC conversion** for next-generation data center power architectures;
