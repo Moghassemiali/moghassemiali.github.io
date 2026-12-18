@@ -87,10 +87,6 @@ This emerging thrust builds directly on my digital-engineering work at UW–Milw
 - **Grid-interactive data centers** that provide flexibility and ride-through while limiting power quality and oscillation impacts on the grid;
 - **Electro-thermal co-design and reliability** of high-density converters and magnetics under highly dynamic AI workloads.
 
-## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Collaborations</span>
-
-My research has been collaborative from the start. At Clemson, I worked with Drs. Christopher Edrington, Behnaz Papari, Gokhan Ozkan, and Zheyu Zhang at RT-COOL. At UW–Milwaukee, I work with Dr. Robert Cuzner and collaborate with academic partners including Virginia Tech, Arizona State University, Florida State University, the University of Texas at Arlington, and the University of South Carolina, and with industry partners including Eaton, G&W Electric, GE Aerospace, and Wolfspeed.
-
 ------
 
 Together, these thrusts advance thermally aware, reliable, and intelligent power electronics for electrified transportation, renewable-rich grids and microgrids, and AI data centers, unified by predictive control, electro-thermal reliability, digital engineering, and real-time validation. See my [publications]({{ '/publications/' | relative_url }}) for details.
