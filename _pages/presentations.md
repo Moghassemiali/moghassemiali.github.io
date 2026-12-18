@@ -19,7 +19,7 @@ author_profile: true
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2024</span>
 
 - **“Heuristic Evolutionary Optimization for Control and Management of Renewable-Based Hybrid Microgrids.”**  
-  *IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.106648684" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+  *IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10664868" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
 
 - **“Nearest Level Control-Based Modular Multi-Level Converters for Power Electronics Building Blocks Concept in Electric Ship Systems.”**  
   *IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10598932" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
@@ -31,6 +31,9 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2023</span>
 
+- **Keynote: “Power Electronics Converters for Renewable Energy Systems.”**  
+  *3rd International Conference on Power Electronics and Renewable Energy Systems (ICPERES-2023)*, Chennai, India, April 28–29, 2023.
+
 - **“Active Thermal Control of AC/DC Power Converter Considering Health Monitoring of Power Modules.”**  
   *IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, 2023. <a href="https://doi.org/10.1109/ESTS56571.2023.10220528" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
 
@@ -38,7 +41,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2021</span>
 
-- **"A Novel Control Scheme for Trans-ZSI-DVR to Enhance Power Quality in Solar Integrated Networks.”**  
+- **“A Novel Control Scheme for Trans-ZSI-DVR to Enhance Power Quality in Solar Integrated Networks.”**  
   *North American Power Symposium (NAPS)*, College Station, TX, USA, 2021. <a href="https://doi.org/10.1109/NAPS52732.2021.9654507" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
 
 ---
