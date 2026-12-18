@@ -9,29 +9,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2027</span>
 
-**[J31]** **A. Moghassemi**, H. Abdallah, R. Cuzner, “Virtual Prototyping Process (VPP): A Metaheuristic Modeling Methodology For Power Electronics Sizing and Arrangement,” *Proceedings of the IEEE*, 2026.
-  <!-- Abstract -->
-  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
-  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
-  <p style="margin-top:10px;">
-  Will be shared once published.
-    </p>
-  </details>
-   <div style="height:8px;"></div>
-   
-### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2026</span>
-
-**[J30]** **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Real-Time Electro-Thermal Management and Data-Driven Degradation Forecasting of Power Electronics Building Blocks in All-Electric Ships,” *Journal of Marine Engineering & Technology*, 2026.
-  <!-- Abstract -->
-  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
-  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
-  <p style="margin-top:10px;">
-  Will be shared once published.
-    </p>
-  </details>
-   <div style="height:8px;"></div>
-  
-**[J29]**  **A. Moghassemi**, L. Timilsina, I. Rahman, G. Ozkan, C. Edrington, Z. Zhang, “Finite Control Set Model Predictive Control for Electro-Thermal Management of Power Electronics Building Blocks in All-Electric Ships,” *Naval Engineers Journal*, 2026.
+**[J35]** K. Monahan, M. Vygoder, J. Zuehl, J. Gudex, **A. Moghassemi**, G. Oriti, R. Cuzner, “The Use of Digital Twins in Inverter-based DERs to Improve Nanogrid Fault Recovery,” *IEEE Access*, 2027. <em style="color:#1E90FF;">(In Prep.)</em>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
   <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -41,7 +19,77 @@ author_profile: true
   </details>
    <div style="height:8px;"></div>
 
-**[J28]**  A. Arsalan, B. Papari, G. Muriithi, L. Timilsina, E. Buraimoh, **A. Moghassemi**, I. Rahman, A. A. Khan, G. Ozkan, C. Edrington, “Real-Time Deep Learning Based Cyberattack Mitigation in Electric Drive Systems,” *IEEE Transactions on Transportation Electrification*, 2026.
+**[J34]** **A. Moghassemi**, H. Abdallah, R. Cuzner, “Virtual Prototyping Process (VPP): A Metaheuristic Modeling Methodology for Power Electronics Sizing and Arrangement,” *Proceedings of the IEEE*, 2027. <em style="color:#1E90FF;">(In Prep.)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J33]** H. Abdallah, R. Cuzner, A. Julian, G. Oriti, **A. Moghassemi**, “A Metaheuristic Optimization-Based Comparison of EMI Filter Requirements in Four-Leg and Conventional Three-Leg Inverters,” *IEEE Journal of Emerging and Selected Topics in Power Electronics*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J32]** **A. Moghassemi**, D. Malekkhani, “Subsynchronous Oscillation in Grid-Forming MMC-HVDC Links of Offshore Wind Farms: Device Lifetime, Energy Yield and Certified Damping,” *Electric Power Systems Research*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J31]** **A. Moghassemi**, D. Malekkhani, “Electro-Thermal Stress and Lifetime of Modular Multilevel Converters Under Subsynchronous Oscillation: Arm-Energy Mechanism and Physics-Informed Estimation,” *IEEE Transactions on Power Electronics*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J30]** **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Real-Time Electro-Thermal Management and Data-Driven Degradation Forecasting of Power Electronics Building Blocks in All-Electric Ships,” *Journal of Marine Engineering & Technology*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J29]** **A. Moghassemi**, I. Rahman, G. Ozkan, C. Edrington, “Finite Control Set Model Predictive Control for Electro-Thermal Management of Power Electronics Building Blocks in All-Electric Ships,” *Naval Engineers Journal*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J28]** I. Rahman, M. Ozden, G. Ozkan, **A. Moghassemi**, A. Arsalan, E. Buraimoh, L. Timilsina, B. Papari, C. Edrington, “Co-Simulation Strategy Using Functional Mock-up Interface for Advanced Thermal Management in Electric Motor Drive,” *eTransportation*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+
+**[J27]** A. Arsalan, B. Papari, G. Muriithi, L. Timilsina, E. Buraimoh, **A. Moghassemi**, I. Rahman, A. Khan, G. Ozkan, C. Edrington, “Real-Time Deep Learning Based Cyberattack Mitigation in Electric Drive Systems,” *IEEE Transactions on Power Electronics*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
   <br>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
@@ -52,7 +100,7 @@ author_profile: true
   </details>
    <div style="height:8px;"></div>
 
-**[J27]**  I. Rahman, M. Ozden, **A. Moghassemi**, L. Timilsina, A. Arsalan, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, “Real-Time Thermal Management Framework for Neutral-Point Clamped Converters in Electric Vehicles Employing Active Thermal Control and Active Cooling,” *IEEE Transactions on Transportation Electrification*, 2026.
+**[J26]** I. Rahman, M. Ozden, **A. Moghassemi**, L. Timilsina, A. Arsalan, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, “Real-Time Thermal Management Framework for Neutral-Point Clamped Converters in Electric Vehicles Employing Active Thermal Control and Active Cooling,” *IEEE Transactions on Transportation Electrification*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
   <br>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
@@ -63,18 +111,7 @@ author_profile: true
   </details>
    <div style="height:8px;"></div>
 
-**[J26]**  G. Muriithi, A. Arsalan, **A. Moghassemi**, A.A. Khan, L. Timilsina, E. Buraimoh, B. Papari, G. Ozkan, C. Edrington, “Real-Time Zero Trust Evaluation Framework for Hybrid Electric Vehicles,” *IEEE Transactions on Information Forensics and Security*, 2026.
-  <br>
-  <!-- Abstract -->
-  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
-  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
-  <p style="margin-top:10px;">
-  Will be shared once published.
-    </p>
-  </details>
-   <div style="height:8px;"></div>
-
-**[J25]**  L. Timilsina, P.H. Hoang, **A. Moghassemi**, E. Buraimoh, A. Arsalan, I. Rahman, G. Ozkan, C. Edrington, “Real-Time Degradation Abatement Technique in Hybrid Electric Vehicle Using Data-Driven Methods,” *International Transactions on Electrical Energy Systems*, 2026.
+**[J25]** L. Timilsina, P.H. Hoang, **A. Moghassemi**, E. Buraimoh, A. Arsalan, I. Rahman, G. Ozkan, C. Edrington, “Real-Time Degradation Abatement Technique in Hybrid Electric Vehicle Using Data-Driven Methods,” *International Transactions on Electrical Energy Systems*, 2027. <em style="color:#1E90FF;">(Under Review)</em>
   <br>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
@@ -87,7 +124,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2025</span>
 
-**[J24]**  L. Timilsina, **A. Moghassemi**, E. Buraimoh, A. Arsalan, I. Rahman, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, “Real-time Analysis of Battery Degradation in a Plug-in Hybrid Electric Vehicle during Vehicle-to-Grid Operation,” *SAE Technical Paper*, 2025-01-5079, 2025. <a href="https://doi.org/10.4271/2025-01-5079" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J24]** L. Timilsina, **A. Moghassemi**, E. Buraimoh, A. Arsalan, I. Rahman, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, “Real-time Analysis of Battery Degradation in a Plug-in Hybrid Electric Vehicles during Vehicle-to-Grid Operation,” *Automotive Technical Papers*, 2025-01-5079, 2025. <a href="https://doi.org/10.4271/2025-01-5079" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -98,14 +135,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SAE25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SAE25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J23]**  E. Buraimoh, G. Ozkan, L. Timilsina, I. Rahman, G. Muriithi, **A. Moghassemi**, A. Arsalan, B. Papari, M. Ozden, C. Edrington, “Adaptive Multi-Parameter Model-Free Delay Compensation for Interface Signals in Distributed Real-Time Co-Simulation of Power Systems,” *IEEE Transactions on Power Systems*, vol. 40, no. 6, pp. 4932-4944, 2025. <a href="https://doi.org/10.1109/TPWRS.2025.3575793" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J23]** E. Buraimoh, G. Ozkan, L. Timilsina, G. Muriithi, **A. Moghassemi**, A. Arsalan, I. Rahman, B. Papari, M. Ozden, C. Edrington, “Adaptive Multi-Parameter Model-Free Delay Compensation in Damping Impedance Interfaced Distributed Power System Co-Simulation,” *IEEE Transactions on Power Systems*, vol. 40, no. 6, pp. 4932–44, 2025. <a href="https://doi.org/10.1109/TPWRS.2025.3575793" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -116,14 +153,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEETPS25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEETPS25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J22]**  A. Khan, L. Timilsina, G. Muriithi, A. Arsalan, **A. Moghassemi**, B. Papari, G. Ozkan, M. Ozden, C. Edrington, N. Boghrabadi, Z. Wang, “Energy Management Systems for Maritime Microgrids: A Comprehensive Review of Intelligent Optimization Strategies,” *IEEE Access*, vol. 13, pp. 171563-171597, 2025. <a href="https://doi.org/10.1109/ACCESS.2025.3613231" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J22]** A. Khan, L. Timilsina, G. Muriithi, A. Arsalan, **A. Moghassemi**, B. Papari, G. Ozkan, C. Edrington, N. Boghrabadi, Z. Wang, “Energy Management Systems for Maritime Microgrids: A Comprehensive Review of Intelligent Optimization Strategies,” *IEEE Access*, vol. 13, pp. 171563–97, 2025. <a href="https://doi.org/10.1109/ACCESS.2025.3613231" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -134,14 +171,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J21]**  **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, G. Muriithi, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, P.K. Chamarthi, “Real-Time Improved Nearest Level Control for Power Electronics Building Blocks in All-Electric Ship Power Systems,” *IEEE Transactions on Industry Applications*, vol. 61, no. 5, pp. 7656-7670, 2025. <a href="https://doi.org/10.1109/TIA.2025.3559049" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J21]** **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, G. Muriithi, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, K. Chamarthi, “Real-Time Improved Nearest Level Control for Power Electronics Building Blocks in All-Electric Ship Power Systems,” *IEEE Transactions on Industry Applications*, vol. 61, no. 5, pp. 7656–70, 2025. <a href="https://doi.org/10.1109/TIA.2025.3559049" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -152,14 +189,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEIAS25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEIAS25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J20]**  A. Arsalan, B. Papari, L. Timilsina, G. Muriithi, **A. Moghassemi**, I. Rahman, E. Buraimoh, G. Ozkan, C. Edrington, “Reliability Score Benchmarking and Resistive Loss Profile-Based Open-Circuit Fault Diagnosis Approach for Motor Drive System,” *IEEE Transactions on Power Electronics*, vol. 40, no. 7, pp. 9824–9839, 2025. <a href="https://doi.org/10.1109/TPEL.2025.3546221" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J20]** A. Arsalan, B. Papari, L. Timilsina, G. Muriithi, **A. Moghassemi**, I. Rahman, E. Buraimoh, G. Ozkan, C. Edrington, “Reliability Score Benchmarking and Resistive Loss Profile-Based Open-Circuit Fault Diagnosis Approach for Motor Drive System,” *IEEE Transactions on Power Electronics*, vol. 40, no. 7, pp. 9824–39, 2025. <a href="https://doi.org/10.1109/TPEL.2025.3546221" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -170,14 +207,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEETPEL25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEETPEL25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J19]**  E. Buraimoh, G. Ozkan, L. Timilsina, G. Muriithi, B. Papari, A. Arsalan, **A. Moghassemi**, M. Ozden, C. Edrington, “Analysis of Model Free Predictors for Interface Signal Delay Compensation in Real-Time Co-simulation,” *IEEE Transactions on Industrial Informatics*, vol. 21, no. 4, pp. 3448–3457, 2025. <a href="https://doi.org/10.1109/TII.2025.3528548" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J19]** E. Buraimoh, G. Ozkan, L. Timilsina, G. Muriithi, B. Papari, A. Arsalan, **A. Moghassemi**, M. Ozden, C. Edrington, “Analysis of Model Free Predictors for Interface Signal Delay Compensation in Real-Time Co-simulation,” *IEEE Transactions on Industrial Informatics*, vol. 21, no. 4, pp. 3448–57, 2025. <a href="https://doi.org/10.1109/TII.2025.3528548" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -188,14 +225,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEETII25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEETII25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J18]**  **A. Moghassemi**, D.S. Vanaja, J. Olamaei, G. Ozkan, C. Edrington, “A Novel Switching Method in PV Fed Quasi-ZSI-DVR for Voltage Quality Enhancement of Photovoltaic Integrated Networks,” *IET Renewable Power Generation*, vol. 19, pp. 1–29, 2025. <a href="https://doi.org/10.1049/rpg2.12575" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J18]** **A. Moghassemi**, D.S. Vanaja, J. Olamaei, G. Ozkan, C. Edrington, “A Novel Switching Method in PV Fed Quasi-ZSI-DVR for Voltage Quality Enhancement of Photovoltaic Integrated Networks,” *IET Renewable Power Generation*, vol. 19, no. 1, p. e12575, 2025. <a href="https://doi.org/10.1049/rpg2.12575" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -206,14 +243,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IETRPG25.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IETRPG25.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J17]**  G. Muriithi, B. Papari, **A. Moghassemi**, A. Sundar, A. Arsalan, L. Timilsina, G. Ozkan, C. Edrington, “Vulnerability Assessment and Detection of Stealthy Sequential Cyberattacks in Hybrid Tracked Vehicles,” *IEEE Transactions on Transportation Electrification*, vol. 11, no. 2, pp. 6472–6489, 2025. <a href="https://doi.org/10.1109/TTE.2024.3510458" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J17]** G. Muriithi, B. Papari, **A. Moghassemi**, A. Sundar, A. Arsalan, E. Buraimoh, L. Timilsina, G. Ozkan, C. Edrington, “Vulnerability Assessment and Detection of Stealthy Sequential Cyberattacks in Hybrid Tracked Vehicles,” *IEEE Transactions on Transportation Electrification*, vol. 11, no. 2, pp. 6472–89, 2025. <a href="https://doi.org/10.1109/TTE.2024.3510458" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -224,14 +261,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEETTE25_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEETTE25_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J16]**  A. Arsalan, B. Papari, L. Timilsina, G. Muriithi, **A. Moghassemi**, I. Rahman, E. Buraimoh, G. Ozkan, C. Edrington, “Enhanced Real-Time ATM-Based MPC for Electric Vehicles with Cyber-Physical Security Aspect,” *IEEE Transactions on Transportation Electrification*, vol. 11, no. 1, pp. 4698–4716, 2025. <a href="https://doi.org/10.1109/TTE.2024.3468887" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J16]** A. Arsalan, B. Papari, L. Timilsina, G. Muriithi, **A. Moghassemi**, I. Rahman, E. Buraimoh, G. Ozkan, C. Edrington, “Enhanced Real-Time ATM-Based MPC for Electric Vehicles with Cyber-Physical Security Aspect,” *IEEE Transactions on Transportation Electrification*, vol. 11, no. 1, pp. 4698–716, 2025. <a href="https://doi.org/10.1109/TTE.2024.3468887" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -242,7 +279,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEETTE25_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEETTE25_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -251,7 +288,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2024</span>
 
-**[J15]**  B. Papari, L. Timilsina, **A. Moghassemi**, A.A. Khan, A. Arsalan, G. Ozkan, C. Edrington, “Advanced Meta Metrics-Based Approach to Assess an Appropriate Optimization Method for Wind/PV/Battery Based Hybrid AC-DC Microgrid,” *e-Prime - Advances in Electrical Engineering, Electronics and Energy*, p. 100640, 2024. <a href="https://doi.org/10.1016/j.prime.2024.100640" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J15]** B. Papari, L. Timilsina, **A. Moghassemi**, A. Khan, A. Arsalan, G. Ozkan, C. Edrington, “Advanced Meta Metrics-Based Approach to Assess an Appropriate Optimization Method for Wind/PV/Battery Based Hybrid AC-DC Microgrid,” *e-Prime - Advances in Electrical Engineering, Electronics and Energy*, vol. 9, p. 100640, 2024. <a href="https://doi.org/10.1016/j.prime.2024.100640" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -262,14 +299,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/EPRIME24.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/EPRIME24.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J14]**  I. Rahman, **A. Moghassemi**, P.K. Chamarthi, G. Ozkan, C. Edrington, B. Papari, “Emerging Trends and Challenges in Thermal Management of Power Electronic Converters: A State of The Art Review,” *IEEE Access*, vol. 12, pp. 50633–50672, 2024. <a href="https://doi.org/10.1109/ACCESS.2024.3385429" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J14]** I. Rahman, **A. Moghassemi**, A. Arsalan, L. Timilsina, K. Chamarthi, B. Papari, G. Ozkan, C. Edrington, “Emerging Trends and Challenges in Thermal Management of Power Electronic Converters: A State of the Art Review,” *IEEE Access*, vol. 12, pp. 50633–72, 2024. <a href="https://doi.org/10.1109/ACCESS.2024.3385429" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -280,7 +317,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS24.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS24.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -289,7 +326,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2023</span>
 
-**[J13]**  L. Timilsina, P.H. Hoang, **A. Moghassemi**, G. Ozkan, B. Papari, C. Edrington, “A Real-Time Prognostic-Based Control Framework for Hybrid Electric Vehicles,” *IEEE Access*, vol. 11, pp. 127589–127607, 2023. <a href="https://doi.org/10.1109/ACCESS.2023.3332689" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J13]** L. Timilsina, P.H. Hoang, **A. Moghassemi**, E. Buraimoh, K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, “A Real-Time Prognostic-Based Control Framework for Hybrid Electric Vehicles,” *IEEE Access*, vol. 11, pp. 127589–607, 2023. <a href="https://doi.org/10.1109/ACCESS.2023.3332689" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -300,7 +337,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS23_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS23_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -350,7 +387,7 @@ author_profile: true
   </div>
 </div>
 
-**[J12]**  **A. Moghassemi**, I. Rahman, G. Ozkan, C. Edrington, Z. Zhang, P.K. Chamarthi, “Power Converters Coolant: Past, Present, Future, And A Path Toward Active Thermal Control in Electrified Ship Power Systems,” *IEEE Access*, vol. 11, pp. 91620–91659, 2023. <a href="https://doi.org/10.1109/ACCESS.2023.3308523" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J12]** **A. Moghassemi**, I. Rahman, G. Ozkan, C. Edrington, Z. Zhang, K. Chamarthi, “Power Converters Coolant: Past, Present, Future, and a Path Toward Active Thermal Control in Electrified Ship Power Systems,” *IEEE Access*, vol. 11, pp. 91620–59, 2023. <a href="https://doi.org/10.1109/ACCESS.2023.3308523" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -361,14 +398,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS23_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS23_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J11]**  S.K. Doniparthi, R. Carter, A.V. Sant **A. Moghassemi**, “Speed Control of PMBLDC Motor Drive Powered By Solar PV Array Using P, PI, and PID Controllers: A Comparison Study,” *Insight-Automatic Control*, vol. 6, p. 569, 2023. <a href="https://pdfs.semanticscholar.org/3d4c/fd561d0cfe3ca655ee9bb964b9ebcb892b0b.pdf" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J11]** S.K. Doniparthi, R. Carter, A.V. Sant, **A. Moghassemi**, “Speed Control of PMBLDC Motor Drive Powered By Solar PV Array Using P, PI, and PID Controllers: A Comparison Study,” *Insight-Automatic Control*, vol. 6, p. 569, 2023. <a href="https://pdfs.semanticscholar.org/3d4c/fd561d0cfe3ca655ee9bb964b9ebcb892b0b.pdf" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -381,7 +418,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2022</span>
 
-**[J10]**  **A. Moghassemi**, S. Ebrahimi, S. Padmanaban, M. Mitolo, J. Holm-Nielsen, “Two Fast Metaheuristic-Based MPPT Techniques for Partially Shaded Photovoltaic System,” *International Journal of Electrical Power & Energy Systems*, vol. 137, p. 107567, 2022. <a href="https://doi.org/10.1016/j.ijepes.2021.107567" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J10]** **A. Moghassemi**, S. Ebrahimi, S. Padmanaban, M. Mitolo, J. Nielsen, “Two Fast Metaheuristic Based MPPT Techniques for Partially Shaded Photovoltaic System,” *International Journal of Electrical Power & Energy Systems*, vol. 137, p. 107567, 2022. <a href="https://doi.org/10.1016/j.ijepes.2021.107567" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -392,7 +429,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IJEPES22.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IJEPES22.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -401,7 +438,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2021</span>
 
-**[J9]**  D.S. Vanaja, A.A. Stonier, **A. Moghassemi**, “A Novel Control Topology for Grid-Integration with Modular Multilevel Inverter,” *International Transactions on Electrical Energy Systems*, vol. 31, no. 12, p. e13135, 2021. <a href="https://doi.org/10.1002/2050-7038.13135" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J9]** D.S. Vanaja, A.A. Stonier, **A. Moghassemi**, “A Novel Control Topology for Grid-Integration with Modular Multilevel Inverter,” *International Transactions on Electrical Energy Systems*, vol. 31, no. 12, p. e13135, 2021. <a href="https://doi.org/10.1002/2050-7038.13135" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -412,14 +449,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEES21.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEES21.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J8]**  M. Saadatmand, G. Gharehpetian, **A. Moghassemi**, J. Guerrero, P. Siano, H. Alhelou, “Damping of Low-Frequency Oscillations in Power Systems by Large-Scale PV Farms: A Comprehensive Review of Control Methods,” *IEEE Access*, vol. 9, pp. 72183–72206, 2021. <a href="https://doi.org/10.1109/ACCESS.2021.3078570" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J8]** M. Saadatmand, G. Gharehpetian, **A. Moghassemi**, J. Guerrero, P. Siano, H. Alhelou, “Damping of Low-Frequency Oscillations in Power Systems by Large-Scale PV Farms: A Comprehensive Review of Control Methods,” *IEEE Access*, vol. 9, pp. 72183–206, 2021. <a href="https://doi.org/10.1109/ACCESS.2021.3078570" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -430,16 +467,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS21_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS21_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2020</span>
-
-**[J7]**  **A. Moghassemi**, S. Padmanaban, V.K. Ramachandaramurthy, M. Mitolo, M. Benbouzid, “A Novel Solar Photovoltaic Fed TransZSI-DVR for Power Quality Improvement of Grid-Connected PV Systems,” *IEEE Access*, vol. 9, pp. 7263–7279, 2020. <a href="https://doi.org/10.1109/ACCESS.2020.3048022" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J7]** **A. Moghassemi**, S. Padmanaban, V. Ramachandaramurthy, M. Mitolo, M. Benbouzid, “A Novel Solar Photovoltaic Fed TransZSI-DVR for Power Quality Improvement of Grid-Connected PV Systems,” *IEEE Access*, vol. 9, pp. 7263–79, 2021. <a href="https://doi.org/10.1109/ACCESS.2020.3048022" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -450,14 +485,16 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEACCESS21_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEACCESS21_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J6]**  **A. Moghassemi**, S. Padmanaban, “Dynamic Voltage Restorer (DVR): A Comprehensive Review of Topologies, Power Converters, Control Methods, and Modified Configurations,” *Energies*, vol. 13, no. 16, p. 4152, 2020. <a href="https://doi.org/10.3390/en13164152" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2020</span>
+
+**[J6]** **A. Moghassemi**, S. Padmanaban, “Dynamic Voltage Restorer (DVR): A Comprehensive Review of Topologies, Power Converters, Control Methods, and Modified Configurations,” *Energies*, vol. 13, no. 16, p. 4152, 2020. <a href="https://doi.org/10.3390/en13164152" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -468,14 +505,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ENERGIES20.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ENERGIES20.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J5]**  **A. Moghassemi**, M. Hosseini, J. Olamaei, “Power Quality Improvement of Grid-Connected Photovoltaic Systems Using Trans-Z-Source Inverter Under Partial Shading Condition,” *Iranian Journal of Science and Technology, Transactions of Electrical Engineering*, vol. 44, no. 4, pp. 1429–1447, 2020. <a href="https://doi.org/10.1007/s40998-020-00338-0" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J5]** **A. Moghassemi**, M. Hosseini, J. Olamaei, “Power Quality Improvement of Grid-Connected Photovoltaic Systems Using Trans-Z-Source Inverter Under Partial Shading Condition,” *Iranian Journal of Science and Technology, Transactions of Electrical Engineering*, vol. 44, no. 4, pp. 1429–47, 2020. <a href="https://doi.org/10.1007/s40998-020-00338-0" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -486,14 +523,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IJSTTEE20.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IJSTTEE20.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J4]**  **A. Moghassemi**, S. Ebrahimi, J. Olamaei, “Maximum Power Point Tracking Methods Used in Photovoltaic Systems: A Review,” *Signal Processing and Renewable Energy*, vol. 4, no. 3, pp. 19–39, 2020. <a href="https://spre.stb.iau.ir/article_676122.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J4]** **A. Moghassemi**, S. Ebrahimi, J. Olamaei, “Maximum Power Point Tracking Methods Used in Photovoltaic Systems: A Review,” *Signal Processing and Renewable Energy*, vol. 4, no. 3, pp. 19–39, 2020. <a href="https://spre.stb.iau.ir/article_676122.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -504,14 +541,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SPRE20_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SPRE20_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J3]**  **A. Moghassemi**, S. Ebrahimi, J. Olamaei, “MPPT and Current Mode Control Methods for PV Modules: A Review and A New Multi-Loop Integrated Method,” *Signal Processing and Renewable Energy*, vol. 4, no. 2, pp. 1–22, 2020. <a href="https://spre.stb.iau.ir/article_673589.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J3]** **A. Moghassemi**, S. Ebrahimi, J. Olamaei, “MPPT and Current Mode Control Methods for PV Modules: A Review and A New Multi-Loop Integrated Method,” *Signal Processing and Renewable Energy*, vol. 4, no. 2, pp. 1–22, 2020. <a href="https://spre.stb.iau.ir/article_673589.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -522,14 +559,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SPRE20_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SPRE20_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[J2]**  S. Ebrahimi, **A. Moghassemi**, J. Olamaei, “PV Inverters and Modulation Strategies: A Review and A Proposed Control Strategy for Frequency and Voltage Regulation,” *Signal Processing and Renewable Energy*, vol. 4, no. 1, pp. 1–21, 2020. <a href="https://spre.stb.iau.ir/article_670422.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J2]** S. Ebrahimi, **A. Moghassemi**, J. Olamaei, “PV Inverters and Modulation Strategies: A Proposed Control Strategy for Frequency and Voltage Regulation,” *Signal Processing and Renewable Energy*, vol. 4, no. 1, pp. 1–21, 2020. <a href="https://spre.stb.iau.ir/article_670422.html" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -540,7 +577,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SPRE20_3.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SPRE20_3.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -549,7 +586,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2016</span>
 
-**[J1]**  J. Olamaei, S. Ebrahimi, **A. Moghassemi**, “Compensation of Voltage Sag Caused by Partial Shading in Grid-Connected PV System Through the Three-Level SVM Inverter,” *Sustainable Energy Technologies and Assessments*, vol. 18, pp. 107–118, 2016. <a href="https://doi.org/10.1016/j.seta.2016.10.001" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[J1]** J. Olamaei, S. Ebrahimi, **A. Moghassemi**, “Compensation of Voltage Sag Caused by Partial Shading in Grid-Connected PV System through the Three-Level SVM Inverter,” *Sustainable Energy Technologies and Assessments*, vol. 18, pp. 107–18, 2016. <a href="https://doi.org/10.1016/j.seta.2016.10.001" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -560,18 +597,32 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SETA16.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SETA16.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
+{% comment %}
+Hidden: not listed in the CV (Dec. 2026). Remove this comment block to show it again.
+**[J26]** G. Muriithi, A. Arsalan, **A. Moghassemi**, A.A. Khan, L. Timilsina, E. Buraimoh, B. Papari, G. Ozkan, C. Edrington, “Real-Time Zero Trust Evaluation Framework for Hybrid Electric Vehicles,” *IEEE Transactions on Information Forensics and Security*, 2026.
+  <br>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
+{% endcomment %}
+
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Conference Papers</span>
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2027</span>
 
-**[C27]** H. Abdallah, **A. Moghassemi**, R. Cuzner, “Metaheuristic Optimization of Conducted EMI Filters for a Common-Mode Reduced Four-Leg Inverter,” *2027 IEEE Applied Power Electronics Conference and Exposition (APEC)*, New Orleans, LA, USA, 2027.
+**[C28]** F. Gony, K. Monahan, Y. Kim, **A. Moghassemi**, Y. Shin, R. Cuzner, “Power Quality Assessment of Power Systems with Large Penetration of IBRs,” *2027 IEEE Energy Conversion Conference and Expo (ECCE)*, Providence, RI, USA, 2027. <em style="color:#1E90FF;">(In Prep.)</em>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
   <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -581,10 +632,19 @@ author_profile: true
   </details>
    <div style="height:8px;"></div>
 
+**[C27]** H. Abdallah, **A. Moghassemi**, A. Julian, G. Oriti, S. Manger, R. Cuzner, “Metaheuristic Optimization of Conducted EMI Filters for a Common-Mode Reduced Four-Leg Inverter,” *2027 IEEE Applied Power Electronics Conference and Exposition (APEC)*, New Orleans, LA, USA, 2027. <em style="color:#1E90FF;">(Accepted)</em>
+  <!-- Abstract -->
+  <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
+  <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
+  <p style="margin-top:10px;">
+  Will be shared once published.
+    </p>
+  </details>
+   <div style="height:8px;"></div>
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2026</span>
 
-**[C26]** K. Monahan, **A. Moghassemi**, J. Zuehl, R. Cuzner, “Faster Real-Time Machine Learning Based Fault Detection in Battery Energy Storage System,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026.
+**[C26]** K. Monahan, **A. Moghassemi**, J. Zuehl, R. Cuzner, “Faster Real-Time Machine Learning Based Fault Detection in Battery Energy Storage System,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026. <em style="color:#1E90FF;">(Early Access)</em>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
   <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -594,7 +654,7 @@ author_profile: true
   </details>
    <div style="height:8px;"></div>
 
-**[C25]** E. Schmitt, **A. Moghassemi**, K. Monahan, R. Cuzner, “Graph-Theory-Based Survivability of Integrated Power and Energy System Architectures,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026.
+**[C25]** E. Schmitt, **A. Moghassemi**, K. Monahan, R. Cuzner, “Graph-Theory-Based Survivability of Integrated Power and Energy System Architectures,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026. <em style="color:#1E90FF;">(Early Access)</em>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
   <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -603,8 +663,8 @@ author_profile: true
     </p>
   </details>
    <div style="height:8px;"></div>
-   
-**[C24]** L. Timilsina, **A. Moghassemi**, A. Khan, K. Bis, B. Papari, C. Edrington, “Fault-Tolerant Operation of a Modular Multilevel Converter for Shipboard Induction Motor Drives Using Adaptive Multi-Level Reconfiguration,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026.
+
+**[C24]** L. Timilsina, **A. Moghassemi**, A. Khan, K. Bis, B. Papari, C. Edrington, “Fault-Tolerant Operation of a Modular Multilevel Converter for Shipboard Induction Motor Drives Using Adaptive Multi-Level Reconfiguration,” *2026 IEEE Energy Conversion Conference and Expo (ECCE)*, Vancouver, BC, Canada, 2026. <em style="color:#1E90FF;">(Early Access)</em>
   <!-- Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
   <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -613,10 +673,10 @@ author_profile: true
     </p>
   </details>
    <div style="height:8px;"></div>
-   
+
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2025</span>
 
-**[C23]**  **A. Moghassemi**, L. Timilsina, I. Rahman, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Electro Thermal Management and Degradation Forecasting of Power Electronics Building Blocks in All-Electric Ships,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, pp. 87–94, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152422" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C23]** **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Electro-Thermal Management and Degradation Forecasting of Power Electronics Building Blocks in All-Electric Ships,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Alexandria, VA, USA, pp. 87–94, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152422" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -627,14 +687,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ESTS25_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ESTS25_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C22]**  I. Rahman, M. Ozden, **A. Moghassemi**, L. Timilsina, G. Ozkan, B. Papari, C. Edrington, “Power Routing Based Electro-Thermal Management of Parallel Power Electronic Converters in All-Electric Ships,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, pp. 154–161, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152420" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C22]** I. Rahman, M. Ozden, G. Ozkan, **A. Moghassemi**, L. Timilsina, O. Ciftci, B. Papari, Z. Zhang, C. Edrington, “Active Thermal Control via Power Routing of Parallel Inverters in All-Electric Ships,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Alexandria, VA, USA, pp. 154–61, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152420" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -645,14 +705,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ESTS25_3.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ESTS25_3.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C21]**  A.A. Khan, G. Muriithi, L. Timilsina, **A. Moghassemi**, B. Papari, C. Edrington, G. Ozkan, N. Boghrabadi, Z. Wang, “Secure Energy Management For Ship Power System Using Federated Learning,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, pp. 517–524, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152431" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C21]** A. Khan, G. Muriithi, L. Timilsina, **A. Moghassemi**, B. Papari, C. Edrington, G. Ozkan, N. Boghrabadi, Z. Wang, “Secure Energy Management for Ship Power Systems Using Federated Learning,” *2025 IEEE Electric Ship Technologies Symposium (ESTS)*, Alexandria, VA, USA, pp. 517–24, 2025. <a href="https://doi.org/10.1109/ESTS62818.2025.11152431" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -663,7 +723,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ESTS25_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ESTS25_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -672,7 +732,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2024</span>
 
-**[C20]**  L. Timilsina, E. Buraimoh, **A. Moghassemi**, I. Rahman, A. Arsalan, G. Muriithi, O. Ciftci, G. Ozkan, B. Papari, C. Edrington, “Hybrid Electric Vehicle Simulation Operation Across Distributed Laboratories Using Hardware Integrated Virtual Environment Concept,” *2024 IEEE 9th Southern Power Electronics Conference (SPEC)*, Brisbane, Australia, pp. 1–8, 2024. <a href="https://doi.org/10.1109/SPEC62217.2024.10892989" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C20]** L. Timilsina, E. Buraimoh, **A. Moghassemi**, I. Rahman, A. Arsalan, G. Muriithi, O. Ciftci, G. Ozkan, B. Papari, C. Edrington, “Hybrid Electric Vehicle Simulation Operation Across Distributed Laboratories Using Hardware Integrated Virtual Environment Concept,” *2024 IEEE Southern Power Electronics Conf. (SPEC)*, Brisbane, Australia, pp. 1–8, 2024. <a href="https://doi.org/10.1109/SPEC62217.2024.10892989" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -683,14 +743,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SPEC24.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SPEC24.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C19]**  **A. Moghassemi**, L. Timilsina, D. Scruggs, A. Arsalan, I. Rahman, A.A. Khan, O. Ciftci, B. Papari, G. Ozkan, C. Edrington, “Heuristic Evolutionary Optimization For Control and Management of Renewable-Based Hybrid Microgrids,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–8, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10664868" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C19]** **A. Moghassemi**, L. Timilsina, D. Scruggs, A. Arsalan, I. Rahman, A. Khan, O. Ciftci, B. Papari, G. Ozkan, C. Edrington, “Heuristic Evolutionary Optimization For Control and Management of Renewable-Based Hybrid Microgrids,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–8, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10664868" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -701,14 +761,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ICDCM24_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ICDCM24_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C18]**  E. Buraimoh, G. Ozkan, L. Timilsina, G. Muriithi, A. Arsalan, B. Papari, **A. Moghassemi**, C. Edrington, M. Ozden, “Distributed Deep Deterministic Policy Gradient Agents For Real-Time Energy Management of DC Microgrid,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–5, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10665114" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C18]** E. Buraimoh, G. Ozkan, L. Timilsina, G. Muriithi, A. Arsalan, B. Papari, **A. Moghassemi**, C. Edrington, M. Ozden, “Distributed Deep Deterministic Policy Gradient Agents For Real-Time Energy Management of DC Microgrid,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–5, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10665114" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -719,14 +779,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ICDCM24_3.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ICDCM24_3.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C17]**  L. Timilsina, **A. Moghassemi**, E. Buraimoh, I. Rahman, A.A. Khan, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, “Degradation and State of Health Prediction of a Battery Used in a Microgrid in Real-Time,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–7, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10665285" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C17]** L. Timilsina, **A. Moghassemi**, E. Buraimoh, I. Rahman, A. Khan, G. Muriithi, G. Ozkan, B. Papari, C. Edrington, “Degradation and State of Health Prediction of a Battery Used in a Microgrid in Real-Time,” *2024 IEEE Sixth International Conference on DC Microgrids (ICDCM)*, Columbia, SC, USA, pp. 1–7, 2024. <a href="https://doi.org/10.1109/ICDCM60322.2024.10665285" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -737,14 +797,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ICDCM24_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ICDCM24_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C16]**  **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, P.K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Nearest Level Control Based Modular Multi-Level Converters for Power Electronics Building Blocks Concept in Electric Ship System,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10598932" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C16]** **A. Moghassemi**, L. Timilsina, I. Rahman, A. Arsalan, K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, Z. Zhang, “Nearest Level Control Based Modular Multi-Level Converters for Power Electronics Building Blocks Concept in Electric Ship System,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10598932" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -755,14 +815,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEC24_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEC24_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C15]**  I. Rahman, **A. Moghassemi**, L. Timilsina, P. Badr, Q. Zhu, R. Prucka, G. Ozkan, C. Edrington, “Model-Based Active Thermal Management for Neutral-Point Clamped Power Converter with Adaptive Weight,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599084" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C15]** I. Rahman, **A. Moghassemi**, L. Timilsina, P. Badr, Q. Zhu, R. Prucka, G. Ozkan, C. Edrington, “Model-Based Active Thermal Management for Neutral-Point Clamped Power Converter with Adaptive Weight,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599084" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -773,14 +833,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEC24_5.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEC24_5.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C14]**  P.K. Chamarthi, **A. Moghassemi**, I. Rahman, L. Timilsina, O. Ciftci, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, “A Novel Four Switch Transformerless Inverter with Step Up/Down Capability for PV Fed Grid Connected Systems,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–5, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599067" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C14]** K. Chamarthi, **A. Moghassemi**, I. Rahman, L. Timilsina, O. Ciftci, E. Buraimoh, G. Ozkan, B. Papari, C. Edrington, “A Novel Four Switch Transformerless Inverter with Step Up/Down Capability for PV Fed Grid Connected Systems,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–5, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599067" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -791,14 +851,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEC24_3.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEC24_3.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C13]**  P.K. Chamarthi, I. Rahman, **A. Moghassemi**, L. Timilsina, O. Ciftci, B. Papari, G. Ozkan, C. Edrington, “A Proposed Cuk Converter-Based Dual-Input Hybrid Converter Topology As EV Charging Station,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10598963" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C13]** K. Chamarthi, I. Rahman, **A. Moghassemi**, L. Timilsina, O. Ciftci, B. Papari, G. Ozkan, C. Edrington, “A Proposed Cuk Converter Based Dual Input Hybrid Converter Topology As EV Charging Station,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10598963" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -809,14 +869,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEC24_4.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEC24_4.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C12]**  L. Timilsina, O. Ciftci, **A. Moghassemi**, E. Buraimoh, I. Rahman, P.K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, “A Dual Energy Management for Hybrid Electric Vehicles,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599012" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C12]** L. Timilsina, O. Ciftci, **A. Moghassemi**, E. Buraimoh, I. Rahman, K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, “A Dual Energy Management for Hybrid Electric Vehicles,” *2024 IEEE Transportation Electrification Conference and Expo (ITEC)*, Chicago, IL, USA, pp. 1–6, 2024. <a href="https://doi.org/10.1109/ITEC60657.2024.10599012" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -827,14 +887,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ITEC24_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ITEC24_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C11]**  L. Timilsina, **A. Moghassemi**, E. Buraimoh, A. Arsalan, P.K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, “Impact of Vehicle-to-Grid (V2G) on Battery Degradation in a Plug-In Hybrid Electric Vehicle,” *SAE World Congress Experience (SAE WCX)*, Detroit, MI, USA, 2024. <a href="https://doi.org/10.4271/2024-01-2000" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C11]** L. Timilsina, **A. Moghassemi**, E. Buraimoh, A. Arsalan, K. Chamarthi, G. Ozkan, B. Papari, C. Edrington, “Impact of Vehicle-to-Grid (V2G) on Battery Degradation in a Plug-In Hybrid Electric Vehicle,” *SAE World Congress Experience (WCX)*, Detroit, MI, USA, 2024. <a href="https://doi.org/10.4271/2024-01-2000" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -845,14 +905,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SAE24_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SAE24_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C10]**  A. Arsalan, B. Papari, I. Rahman, L. Timilsina, **A. Moghassemi**, G. Muriithi, G. Ozkan, C. Edrington, “Machine Learning Approach for Open Circuit Fault Detection and Localization in EV Motor Drive Systems,” *SAE World Congress Experience (SAE WCX)*, Detroit, MI, USA, 2024. <a href="https://doi.org/10.4271/2024-01-2790" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C10]** A. Arsalan, B. Papari, I. Rahman, L. Timilsina, **A. Moghassemi**, G. Muriithi, G. Ozkan, C. Edrington, E. Buraimoh, “Machine Learning Approach for Open Circuit Fault Detection and Localization in EV Motor Drive Systems,” *SAE World Congress Experience (WCX)*, Detroit, MI, USA, 2024. <a href="https://doi.org/10.4271/2024-01-2790" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -863,7 +923,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SAE24_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SAE24_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -872,7 +932,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2023</span>
 
-**[C9]**  P.K. Chamarthi, C. Edrington, A. Arsalan, L. Timilsina, B. Papari, G. Ozkan, **A. Moghassemi**, “A Novel 1-ϕ Cuk Based On-Board EV Charger with Minimal Power Components,” *2023 SAE Energy & Propulsion Conference & Exhibition (EPCE)*, Greenville, SC, USA, 2023-01-1686, 2023. <a href="https://doi.org/10.4271/2023-01-1686" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C9]** K. Chamarthi, C. Edrington, A. Arsalan, L. Timilsina, B. Papari, G. Ozkan, **A. Moghassemi**, “A Novel 1-ɸ Cuk Based On-Board EV Charger with Minimal Power Components,” *2023 SAE Energy & Propulsion Conference & Exhibition (EPCE)*, Greenville, SC, USA, 2023-01-1686, 2023. <a href="https://doi.org/10.4271/2023-01-1686" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -883,14 +943,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/SAE23.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/SAE23.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C8]**  **A. Moghassemi**, G. Ozkan, C. Edrington, G. Muriithi, Z. Zhang, “Active Thermal Control of AC/DC Power Converter Considering Health Monitoring of Power Modules,” *2023 IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, pp. 78–85, 2023. <a href="https://doi.org/10.1109/ESTS56571.2023.10220528" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C8]** **A. Moghassemi**, G. Ozkan, C. Edrington, G. Muriithi, Z. Zhang, “Active Thermal Control of AC/DC Power Converter Considering Health Monitoring of Power Modules,” *2023 IEEE Electric Ship Technologies Symposium (ESTS)*, Alexandria, VA, USA, pp. 78–85, 2023. <a href="https://doi.org/10.1109/ESTS56571.2023.10220528" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -901,14 +961,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ESTS23_1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ESTS23_1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C7]**  G. Muriithi, B. Papari, **A. Moghassemi**, A. Arsalan, G. Ozkan, C. Edrington, “Security Enhancement of Cyber-Physical DC Ship Power System Using Scalable Deep Learning Method,” *2023 IEEE Electric Ship Technologies Symposium (ESTS)*, Old Town Alexandria, VA, USA, pp. 520–527, 2023. <a href="https://doi.org/10.1109/ESTS56571.2023.10220475" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C7]** G. Muriithi, B. Papari, **A. Moghassemi**, A. Arsalan, G. Ozkan, C. Edrington, “Security Enhancement of Cyber-Physical DC Ship Power System Using Scalable Deep Learning Method,” *2023 IEEE Electric Ship Technologies Symposium (ESTS)*, Alexandria, VA, USA, pp. 520–527, 2023. <a href="https://doi.org/10.1109/ESTS56571.2023.10220475" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -919,7 +979,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ESTS23_2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ESTS23_2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -928,7 +988,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2021</span>
 
-**[C6]**  **A. Moghassemi**, S. Ebrahimi, F. Ferdowsi, “A Novel Control Scheme for TransZSI-DVR to Enhance Power Quality in Solar Integrated Networks,” *2021 North American Power Symposium (NAPS)*, College Station, TX, USA, pp. 1–6, 2021. <a href="https://doi.org/10.1109/NAPS52732.2021.9654507" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C6]** **A. Moghassemi**, S. Ebrahimi, F. Ferdowsi, “A Novel Control Scheme for TransZSI-DVR to Enhance Power Quality in Solar Integrated Networks,” *2021 North American Power Symposium (NAPS)*, College Station, TX, USA, pp. 1–6, 2021. <a href="https://doi.org/10.1109/NAPS52732.2021.9654507" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -939,7 +999,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/NAPS21.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/NAPS21.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -948,7 +1008,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2020</span>
 
-**[C5]**  **A. Moghassemi**, S. Ebrahimi, “Modified SVPWM for Trans-Z-Source Inverter-Based PV Systems,” *The 7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037743" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C5]** **A. Moghassemi**, S. Ebrahimi, “Modified SVPWM for Trans-Z-Source Inverter-Based PV Systems,” *7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037743" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -959,14 +1019,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEC1.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEC1.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C4]**  F. Zareei, M. Hosseini, **A. Moghassemi**, “Optimal Placement and Sizing of Distributed Generation via a Hybrid Multi-Objective Artificial Bee Colony and Differential Evolution Algorithms,” *The 7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037744" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C4]** F. Zareei, M. Hosseini, **A. Moghassemi**, “Optimal Placement and Sizing of Distributed Generation via a Hybrid Multi-Objective Artificial Bee Colony and Differential Evolution Algorithms,” *7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037744" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -977,14 +1037,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEC3.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEC3.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C3]**  S. Ebrahimi, **A. Moghassemi**, M. Mola, “Target Tracer Switching Strategy for Multi-Level PV Inverters Motor Drives Based on MPC,” *The 7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037760" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C3]** S. Ebrahimi, **A. Moghassemi**, M. Mola, “Target Tracer Switching Strategy for Multi-Level PV Inverters Motor Drives Based on MPC,” *7th National Congress of Electrical and Computer Engineering of Iran*, Tehran, Iran, 2020. <a href="https://civilica.com/doc/1037760" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -995,7 +1055,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/IEEEC2.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/IEEEC2.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -1004,7 +1064,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2014</span>
 
-**[C2]**  **A. Moghassemi**, J. Olamaei, M. Hosseini, “Simulation of Photovoltaic System Based on Zero-Current Switching Forward Converter,” *The 17th Iranian Student Conference on Electrical Engineering*, Kish, Iran, 2014. <a href="https://www.researchgate.net/publication/311261064_Simulation_of_Photovoltaic_System_Based_on_Zero-Current_Switching_Forward_Converter" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C2]** **A. Moghassemi**, J. Olamaei, M. Hosseini, “Simulation of Photovoltaic System Based on Zero-Current Switching Forward Converter,” *The 17th Iranian Student Conference on Electrical Engineering*, Kish, Iran, 2014. <a href="https://www.researchgate.net/publication/311261064_Simulation_of_Photovoltaic_System_Based_on_Zero-Current_Switching_Forward_Converter" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -1015,14 +1075,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/ISCEE14.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/ISCEE14.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[C1]**  **A. Moghassemi**, K. Rostampoor, “New Control Technique in DVR As A Series Compensator to Protect Sensitive Loads Against Voltage Disturbances,” *The 1st Conference on Electrical and Electronic Engineering North West of Iran*, Tabriz, Iran, pp. 76–81, 2014. <a href="https://www.researchgate.net/publication/311261309_The_Use_of_New_Control_Technique_in_Dynamic_Voltage_Restorer_DVR_as_a_Series_Compensator_to_Protect_Sensitive_Loads_Against_Voltage_Disturbances" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[C1]** **A. Moghassemi**, K. Rostampoor, “New Control Technique in DVR As A Series Compensator to Protect Sensitive Loads Against Voltage Disturbances,” *The 1st Conference on Electrical and Electronic Engineering North West of Iran*, Tabriz, Iran, pp. 76–81, 2014. <a href="https://www.researchgate.net/publication/311261309_The_Use_of_New_Control_Technique_in_Dynamic_Voltage_Restorer_DVR_as_a_Series_Compensator_to_Protect_Sensitive_Loads_Against_Voltage_Disturbances" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -1033,7 +1093,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/DVR14.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/DVR14.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -1044,7 +1104,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2022</span>
 
-**[B3]**  T. Kerci, W. Zhong, **A. Moghassemi**, F. Milano, P. Moutis, “Frequency Control and Regulating Reserves by VPPs,” *Scheduling and Operation of Virtual Power Plants*, pp. 131–162, Cambridge: Elsevier, 2022. <a href="https://doi.org/10.1016/B978-0-32-385267-8.00011-1" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[B3]** T. Kerci, W. Zhong, **A. Moghassemi**, F. Milano, P. Moutis, “Frequency Control and Regulating Reserves by VPPs,” *Scheduling and Operation of Virtual Power Plants*, pp. 131–162, Cambridge: Elsevier, 2022. <a href="https://doi.org/10.1016/B978-0-32-385267-8.00011-1" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -1055,14 +1115,14 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/VPP6.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/VPP6.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
   </details>
    <div style="height:8px;"></div>
 
-**[B2]** Z. Shah, **A. Moghassemi**, P. Moutis, “Frameworks of Considering RESs and Loads Uncertainties in VPP Decision-Making,” *Scheduling and Operation of Virtual Power Plants*, pp. 163–190, Cambridge: Elsevier, 2022. <a href="https://doi.org/10.1016/B978-0-32-385267-8.00015-9" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[B2]** Z. Shah, **A. Moghassemi**, P. Moutis, “Frameworks of Considering RESs and Loads Uncertainties in VPP Decision-Making,” *Scheduling and Operation of Virtual Power Plants*, pp. 209–226, Cambridge: Elsevier, 2022. <a href="https://doi.org/10.1016/B978-0-32-385267-8.00015-9" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -1073,7 +1133,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/VPP10.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/VPP10.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
@@ -1082,7 +1142,7 @@ author_profile: true
 
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">2019</span>
 
-**[B1]** **A. Moghassemi**, S. Ebrahimi, “Application of Renewable Energy Systems in MATLAB/Simulink Software: PV Solar and Wind Turbine,” *Roham Andisheh Press*, Tehran, Iran, 2019. <a href="https://www.researchgate.net/publication/334548587_Application_of_Renewable_Energy_Systems_in_MATLABSimulink_Software_PV_Solar_and_Wind_Turbine" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
+**[B1]** **A. Moghassemi**, S. Ebrahimi, *Application of Renewable Energy Systems in MATLAB/Simulink Software: PV Solar and Wind Turbine*, Tehran, Iran: Roham Andisheh Press, 2019. <a href="https://www.researchgate.net/publication/334548587_Application_of_Renewable_Energy_Systems_in_MATLABSimulink_Software_PV_Solar_and_Wind_Turbine" target="_blank" style="color:#1E90FF; text-decoration:none; margin-left:4px;"><i class="fas fa-external-link-alt" style="font-size:0.85em;"></i></a>
   <!-- Abstract + Graphical Abstract -->
   <details style="background:#f8fbff; padding:12px; border-radius:8px; border:1px solid #d9e9ff; margin-top:10px; transition:0.3s;">
     <summary><strong style="color:#1E90FF;">Abstract</strong></summary>
@@ -1099,7 +1159,7 @@ author_profile: true
 
     <div style="margin-top:18px;">
       <strong style="color:#FF8C00;">Graphical Abstract</strong>
-      <img src="{{ '/images/GA/BOOK19.jpg' | relative_url }}"
+      <img loading="lazy" src="{{ '/images/GA/BOOK19.jpg' | relative_url }}"
            style="width:100%; margin-top:10px;"
            alt="Graphical Abstract">
     </div>
