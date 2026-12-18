@@ -20,13 +20,12 @@ redirect_from:
 
 <div class="home">
 
-<p class="home-lead">Hi, I'm <strong>Dr. Ali Moghassemi</strong>, a Research Scientist at the
-<a href="https://sites.uwm.edu/sees" target="_blank">Center for Sustainable Electrical Energy Systems (SEES)</a>,
+<p class="home-lead">Hi, I'm <strong>Dr. Ali Moghassemi</strong>, a Research Scientist at the Center for Sustainable Electrical Energy Systems (SEES),
 University of Wisconsin–Milwaukee. I lead government- and industry-funded research on power electronic conversion systems,
 transportation electrification, microgrids, and resilient power distribution architectures, and I mentor graduate and
 undergraduate researchers.</p>
 
-<p>I received my Ph.D. in Electrical Engineering from Clemson University in 2025, where I was honored with two
+<p>I received my Ph.D. in Electrical Engineering from Clemson University, Real-Time COntrols and Optimization Laboratory (RT-COOL), in 2025, where I was honored with two
 <em>Outstanding Graduate Researcher</em> awards. My dissertation developed a multi-objective electro-thermal management
 framework for Modular Multilevel Converter (MMC)-based Power Electronics Building Blocks (PEBBs) in all-electric ships,
 integrating model predictive control, electro-thermal characterization, and data-driven degradation forecasting.</p>
@@ -46,7 +45,7 @@ simulation and Hardware-in-the-Loop (HiL) validation, digital twins, and AI/ML-e
 </ul>
 {% if site.data.news.size > 5 %}
 <details class="home-more">
-  <summary><span class="home-more-closed">Show more news ({{ site.data.news.size | minus: 5 }})</span> <span class="home-more-open">Show less</span></summary>
+  <summary><span class="home-more-closed">Show more ({{ site.data.news.size | minus: 5 }})</span> <span class="home-more-open">Show less</span></summary>
   <ul class="home-news">
   {% for item in site.data.news offset:5 %}
     <li><span class="home-news-date">{{ item.date }}</span> <span class="home-news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
@@ -62,7 +61,7 @@ simulation and Hardware-in-the-Loop (HiL) validation, digital twins, and AI/ML-e
   <li><div class="home-cv-row"><strong>Post-Doctoral Research Associate</strong> <span class="home-cv-date">Jun. 2025 – May 2026</span></div>
       University of Wisconsin–Milwaukee, SEES (Dr. Robert Cuzner)</li>
   <li><div class="home-cv-row"><strong>Graduate Research Assistant</strong> <span class="home-cv-date">Aug. 2022 – May 2025</span></div>
-      Clemson University, Real-Time COntrols and Optimization Laboratory (RT-COOL) (Dr. Christopher Edrington)</li>
+      Clemson University, RT-COOL (Dr. Christopher Edrington)</li>
   <li><div class="home-cv-row"><strong>Technical Expert</strong> <span class="home-cv-date">Jun. 2021 – Aug. 2022</span></div>
       Intelligent Control &amp; Processing (ICP) Company, Tehran, Iran</li>
 </ul>
@@ -70,7 +69,8 @@ simulation and Hardware-in-the-Loop (HiL) validation, digital twins, and AI/ML-e
 <h2 class="home-h2"><span>Education</span></h2>
 <ul class="home-cv">
   <li><div class="home-cv-row"><strong>Ph.D. in Electrical Engineering</strong> <span class="home-cv-date">2025</span></div>
-      Clemson University. Dissertation: <em>Real-Time Active Thermal Management and Degradation Forecasting of PEBBs in All-Electric Ships</em>
+      Clemson University.
+    Dissertation: <em>Real-Time Active Thermal Management and Degradation Forecasting of PEBBs in All-Electric Ships</em>
       <a href="https://open.clemson.edu/all_dissertations/3903" target="_blank" class="home-ext">{{ ext }}</a></li>
   <li><div class="home-cv-row"><strong>M.Sc. in Electrical Engineering</strong> <span class="home-cv-date">2015</span></div>
       Islamic Azad University, South Tehran</li>
