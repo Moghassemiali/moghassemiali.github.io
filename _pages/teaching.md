@@ -21,7 +21,6 @@ author_profile: true
 
 - Industrial Electronics -- Undergraduate -- 3 Credits
 - Power Systems Analysis -- Undergraduate -- 3 Credits
-- Protections and Relays -- Undergraduate -- 3 Credits
 - Electric Machines -- Undergraduate -- 3 Credits
 
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Islamic Azad University, South Tehran</span>
@@ -33,6 +32,6 @@ author_profile: true
 ### <span style="border-left:6px solid #1E90FF; padding-left:10px;">Fall '10, Spring/Fall '11, Spring/Fall '12, Spring/Fall '13, Spring/Fall '14, Spring '15</span>
 
 - Teaching Assistant -- Electric Circuits I -- Undergraduate -- 3 Credits
-- Teaching Assistant -- Electric Circuits II - Undergraduate -- 3 Credits
+- Teaching Assistant -- Electric Circuits II -- Undergraduate -- 3 Credits
 - Teaching Assistant -- Power Electronics -- Graduate -- 3 Credits
 - Teaching Assistant -- Advanced Power Systems Operation -- Graduate -- 3 Credits
