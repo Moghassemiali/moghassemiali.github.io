@@ -9,10 +9,10 @@ author_profile: true
 
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Research Vision</span>
 
-Power electronic converters determine the efficiency, power density, and reliability of electrified systems, from all-electric ships and electric vehicles to inverter-dominated grids and AI data centers. My goal is to build **thermally aware, reliable, and intelligent power electronic systems**: converters that sense their condition, anticipate degradation, and adapt in real time, designed through digital engineering rather than trial and error.
+Power electronic converters determine the efficiency, power density, and reliability of electrified systems, from all-electric ships and electric vehicles to inverter-dominated grids and AI data centers. My research aims to build **thermally aware, reliable, and intelligent power electronic systems for resilient electrified energy infrastructure**: converters that sense their condition, anticipate degradation, and adapt in real time, designed through digital engineering rather than trial and error.
 
 <div class="research-box">
-<strong>Core capabilities</strong>
+<strong>Methods</strong>
 <ol>
   <li>Model predictive and multi-objective control</li>
   <li>Electro-thermal modeling, degradation forecasting, and reliability</li>
@@ -23,33 +23,36 @@ Power electronic converters determine the efficiency, power density, and reliabi
 
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Thrust 1: Electrified Transportation</span>
 
-Converters for ships, aircraft, and vehicles that deliver high power density under severe thermal and mission constraints.
+Converters that deliver high power density and reliability under severe thermal and mission constraints.
 
-- **All-electric ships (Ph.D., Clemson):** predictive control, electro-thermal management, and degradation forecasting for MMC-based Power Electronics Building Blocks (PEBBs).
-- **Hardware:** designed and validated a dual-PMSM dynamometer and a 10 kW SiC three-level NPC inverter through CHiL testing.
-- **Vehicles:** prognostic-based control and battery-aware energy management for hybrid electric vehicles (**2026 Typhoon HiL Best Paper Award**), plus fault diagnosis and cyber-security of motor drives.
-- **Navy power systems (UWM):** system-level design, survivability, and fault-tolerant operation of integrated power and energy systems.
+**Applications:** all-electric ships, electric and hybrid vehicles, electrified aircraft.
 
-**Next:** self-protecting PEBBs with AI-based health prognostics and digital twins; electrified aviation; fault-tolerant and cyber-resilient drives.
+- **Power Electronics Building Blocks (PEBBs):** MMC-based converters with predictive control, electro-thermal management, and degradation forecasting, toward self-protecting, mission-aware operation.
+- **Shipboard power systems:** system-level design, survivability, and fault-tolerant operation of integrated power and energy systems.
+- **Traction drives and energy management:** prognostic-based control, battery-aware energy management, and thermal management of converters and motor drives.
+- **Fault tolerance and security:** fault diagnosis and cyber-resilient operation of converters and drives for mission-critical platforms.
 
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Thrust 2: Renewable Energy, Microgrids, and the Grid Edge</span>
 
 Keeping grids stable and resilient as inverter-based resources (IBRs) replace synchronous generation.
 
-- **PV and power quality:** Z-source inverter-based dynamic voltage restorers, fast MPPT under partial shading, and oscillation damping with large PV farms.
-- **Microgrids:** optimization and deep reinforcement learning for energy management, battery health prediction, and real-time co-simulation.
-- **IBR-dominated grids:** oscillation in grid-forming MMC-HVDC links, digital twins for fault recovery, and power quality with high IBR penetration.
+**Applications:** PV and wind integration, AC/DC and maritime microgrids, distribution and transmission grids.
 
-**Next:** grid-forming control for weak, low-inertia grids; self-healing, cyber-secure microgrids; grid-edge devices validated through PHiL testing.
+- **Grid-forming and grid-following control:** stability, oscillation, and fault ride-through in weak, low-inertia, IBR-dominated grids.
+- **Power quality and grid-edge devices:** dynamic voltage restorers, D-STATCOMs, and medium-voltage grid-edge controllers.
+- **Intelligent microgrids:** optimization and AI-enabled energy management that accounts for storage and converter health, toward self-healing, cyber-secure operation.
+- **Validation:** real-time co-simulation, digital twins, and PHiL testing of IBR controls.
 
 ## <span style="border-left:10px solid #003f87; padding-left:12px; font-size:1.3rem; font-weight:800;">Thrust 3: AI Data Centers</span>
 
 Efficient, compact, reliable, and grid-friendly power delivery for one of the fastest-growing loads on the grid.
 
-- **Virtual Prototyping Process (UWM):** metaheuristic sizing of power electronics, with magnetic and thermal equivalent-circuit models for magnetics design.
-- **EMI filters:** metaheuristic optimization of filters for advanced inverter topologies.
+**Applications:** data center power delivery, medium-voltage and DC distribution architectures.
 
-**Next:** solid-state transformers and MV-to-DC conversion; grid-interactive data centers; electro-thermal co-design of converters and magnetics under dynamic AI workloads.
+- **Solid-state transformers:** MMC-based and medium-voltage-to-DC conversion for next-generation data center architectures.
+- **Virtual prototyping:** metaheuristic sizing of converters, magnetics, and EMI filters using magnetic and thermal equivalent-circuit models.
+- **Electro-thermal co-design:** reliability of high-density converters and magnetics under highly dynamic AI workloads.
+- **Grid-interactive data centers:** flexibility and ride-through while limiting power quality and oscillation impacts on the grid.
 
 ------
 
