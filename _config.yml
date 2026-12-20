@@ -25,9 +25,10 @@ author:
   avatar           : "IMG_7536.JPG"
   name             : "Ali Moghassemi, Ph.D."
   pronouns         : # example: "he/him"  
-  bio              : "Research Scientist"
+  bio              : "Research Scientist II"
   location         : # "Earth"
-  employer         : "UW-Milwaukee"
+  employer         : "University of Wisconsin–Milwaukee"
+  employer_url     : "https://sites.uwm.edu/sees"
   uri              : # URL
   email            : "moghasse@uwm.edu" 
 
