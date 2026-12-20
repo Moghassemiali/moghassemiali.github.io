@@ -268,3 +268,14 @@ html[data-theme="dark"] .pub-st-early { background: rgba(60,200,120,0.12); borde
   .pubs-toolbar { position: static; }
   .pubs-count { margin-left: 0; flex-basis: 100%; }
 }
+
+/* ===================== Sidebar: brand-colored icons ===================== */
+.author__urls .fa-building-columns { color: #d4a000 !important; }   /* UWM gold */
+.author__urls .fa-envelope         { color: #EA4335 !important; }   /* email red */
+.author__urls .ai-google-scholar   { color: #4285F4 !important; }   /* Google blue */
+.author__urls .ai-orcid            { color: #A6CE39 !important; }   /* ORCID green */
+.author__urls .ai-scopus           { color: #E9711C !important; }   /* Scopus orange */
+.author__urls .ai-clarivate        { color: #5E33BF !important; }   /* Clarivate purple */
+.author__urls .fa-linkedin, .author__urls .fa-linkedin-in { color: #0A66C2 !important; }
+html[data-theme="dark"] .author__urls .ai-clarivate { color: #a98bff !important; }
+html[data-theme="dark"] .author__urls .fa-linkedin, html[data-theme="dark"] .author__urls .fa-linkedin-in { color: #4ea1ff !important; }
