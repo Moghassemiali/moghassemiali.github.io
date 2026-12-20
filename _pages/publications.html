@@ -35,7 +35,6 @@ author_profile: true
     <button data-v="book">Book</button>
   </div>
   <div class="pubs-chips" data-filter="status" role="group" aria-label="Status">
-    <button class="on" data-v="">Any status</button>
     <button data-v="published">Published</button>
     <button data-v="early">Accepted / Early Access</button>
     <button data-v="review">Under Review</button>
@@ -125,11 +124,22 @@ author_profile: true
     empty.hidden = shown > 0;
   }
   q.addEventListener('input', apply);
+  // One "All" button: it clears both filters. Type buttons pick one type;
+  // status buttons toggle on and off (click again to clear).
+  function paint() {
+    document.querySelectorAll('.pubs-chips button').forEach(function (x) {
+      var key = x.parentNode.dataset.filter, v = x.dataset.v;
+      x.classList.toggle('on', v === '' ? !f.type && !f.status : f[key] === v);
+    });
+  }
   document.querySelectorAll('.pubs-chips').forEach(function (g) {
     g.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      g.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
-      f[g.dataset.filter] = b.dataset.v; apply();
+      var key = g.dataset.filter, v = b.dataset.v;
+      if (v === '') { f.type = ''; f.status = ''; }
+      else if (key === 'status' && f.status === v) { f.status = ''; }
+      else { f[key] = v; }
+      paint(); apply();
     });
   });
   document.querySelectorAll('[data-toggle]').forEach(function (b) {
