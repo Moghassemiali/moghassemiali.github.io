@@ -10,18 +10,10 @@ author_profile: true
   The old Markdown version of this page is in git history (_pages/publications.md).
 {% endcomment %}
 {% assign pubs = site.data.publications | where_exp: "p", "p.hidden != true" %}
-{% assign journals = pubs | where: "type", "journal" %}
-{% assign confs = pubs | where: "type", "conference" %}
-{% assign books = pubs | where: "type", "book" %}
 
 <div class="pubs">
 
-<p class="pubs-summary">
-  <a href="#journal">{{ journals.size }} journal articles</a> ·
-  <a href="#conference">{{ confs.size }} conference papers</a> ·
-  <a href="#book">{{ books.size }} books/book chapters</a> ·
-  <a href="{{ site.author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>
-</p>
+<p class="pubs-summary">You can also find my papers on <a href="{{ site.author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>.</p>
 
 <div class="pubs-toolbar">
   <div class="pubs-search">

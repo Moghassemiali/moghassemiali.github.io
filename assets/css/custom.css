@@ -217,7 +217,7 @@ html[data-theme="dark"] .masthead { border-bottom-color: #4d8fd6 !important; }
 .pubs { --pub-accent: #1E90FF; --pub-navy: #003f87; --pub-soft: #f6f9fe; --pub-line: #dbe7f7; --pub-card: #fff; }
 html[data-theme="dark"] .pubs, html[data-theme="dark"] .pub-lightbox { --pub-navy: #8fc1ff; --pub-soft: rgba(30,144,255,0.07); --pub-line: rgba(143,193,255,0.22); --pub-card: rgba(255,255,255,0.03); }
 .pubs a { color: var(--pub-accent); text-decoration: none; }
-.pubs-summary { font-family: var(--font-sans); font-size: 0.85em; margin: 0 0 1em; }
+.pubs-summary { font-size: 0.9em; margin: 0 0 1em; }
 .pubs-toolbar { position: sticky; top: 0; z-index: 5; background: var(--global-bg-color, #fff); padding: 0.7em 0; border-bottom: 1px solid var(--pub-line);
   display: flex; flex-wrap: wrap; gap: 0.5em 0.8em; align-items: center; font-family: var(--font-sans); }
 .pubs-search { flex: 1 1 100%; display: flex; align-items: center; gap: 0.5em; border: 1px solid var(--pub-line); border-radius: 999px; padding: 0.35em 0.9em; background: var(--pub-card); }
