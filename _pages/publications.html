@@ -4,33 +4,146 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+{% comment %}
+  Publications page. All entries live in _data/publications.yml.
+  Graphical-abstract thumbnails live in images/GA/thumbs/ (same name, .jpg).
+  The old Markdown version of this page is in git history (_pages/publications.md).
+{% endcomment %}
+{% assign pubs = site.data.publications | where_exp: "p", "p.hidden != true" %}
+{% assign journals = pubs | where: "type", "journal" %}
+{% assign confs = pubs | where: "type", "conference" %}
+{% assign books = pubs | where: "type", "book" %}
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<div class="pubs">
 
-{% include base_path %}
+<p class="pubs-summary">
+  <a href="#journal">{{ journals.size }} journal articles</a> ·
+  <a href="#conference">{{ confs.size }} conference papers</a> ·
+  <a href="#book">{{ books.size }} books/book chapters</a> ·
+  <a href="{{ site.author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+</p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<div class="pubs-toolbar">
+  <div class="pubs-search">
+    <i class="fas fa-search"></i>
+    <input type="search" id="pubs-q" placeholder="Search title, author, journal, year…" aria-label="Search publications">
+  </div>
+  <div class="pubs-chips" data-filter="type" role="group" aria-label="Type">
+    <button class="on" data-v="">All</button>
+    <button data-v="journal">Journal</button>
+    <button data-v="conference">Conference</button>
+    <button data-v="book">Book</button>
+  </div>
+  <div class="pubs-chips" data-filter="status" role="group" aria-label="Status">
+    <button class="on" data-v="">Any status</button>
+    <button data-v="published">Published</button>
+    <button data-v="early">Accepted / Early Access</button>
+    <button data-v="review">Under Review</button>
+    <button data-v="prep">In Prep.</button>
+  </div>
+  <div class="pubs-count" id="pubs-count" aria-live="polite"></div>
+</div>
 
+{% assign sections = "journal|Journal Articles,conference|Conference Papers,book|Books/Book Chapters" | split: "," %}
+{% for s in sections %}
+{% assign key = s | split: "|" | first %}
+{% assign label = s | split: "|" | last %}
+{% assign list = pubs | where: "type", key %}
+<section class="pubs-section" id="{{ key }}">
+<h2 class="pubs-h2"><span>{{ label }}</span></h2>
+{% assign years = list | group_by: "year" %}
+{% for y in years %}
+<div class="pubs-year">
+<h3 class="pubs-h3"><span>{{ y.name }}</span></h3>
+{% for p in y.items %}
+{% case p.status %}
+  {% when "Under Review" %}{% assign sk = "review" %}
+  {% when "In Prep." %}{% assign sk = "prep" %}
+  {% when "Accepted" %}{% assign sk = "early" %}
+  {% when "Early Access" %}{% assign sk = "early" %}
+  {% else %}{% assign sk = "published" %}
+{% endcase %}
+{% assign has_abs = true %}
+{% if p.abstract == nil or p.abstract contains "Will be shared" %}{% assign has_abs = false %}{% endif %}
+{% capture q %}{{ p.id }} {{ p.title }} {{ p.authors | remove: '*' }} {{ p.venue }} {{ p.details }} {{ p.year }} {{ p.status }} {{ p.award }}{% endcapture %}
+<article class="pub" id="{{ p.id }}" data-type="{{ p.type }}" data-status="{{ sk }}" data-q="{{ q | downcase | escape }}">
+  {% if p.ga %}
+  {% assign thumb = p.ga | replace: "/images/GA/", "/images/GA/thumbs/" | split: "." | first | append: ".jpg" %}
+  <button class="pub-thumb" data-full="{{ p.ga | relative_url }}" aria-label="Open graphical abstract for {{ p.id }}">
+    <img loading="lazy" src="{{ thumb | relative_url }}" alt="Graphical abstract: {{ p.title | escape }}">
+  </button>
+  {% endif %}
+  <div class="pub-body">
+    <div class="pub-title">{{ p.title }}</div>
+    <div class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    <div class="pub-venue">{% if p.venue != "" %}<em>{{ p.venue }}</em>{% if p.details != "" %}, {% endif %}{% endif %}{{ p.details }}</div>
+    <div class="pub-meta">
+      <span class="pub-tag pub-id">{{ p.id }}</span>
+      {% if p.status %}<span class="pub-tag pub-st-{{ sk }}">{{ p.status }}</span>{% endif %}
+      {% if p.award %}<span class="pub-tag pub-award">🏆 {{ p.award }}</span>{% endif %}
+      {% if has_abs %}<button class="pub-btn" aria-expanded="false" data-toggle="abs-{{ p.id }}"><i class="fas fa-align-left"></i> Abstract</button>{% endif %}
+      {% if p.link %}<a class="pub-btn" href="{{ p.link }}" target="_blank">{% if p.link contains "doi.org" %}<i class="fas fa-external-link-alt"></i> DOI{% else %}<i class="fas fa-external-link-alt"></i> Link{% endif %}</a>{% endif %}
+      {% if p.award %}<a class="pub-btn" href="https://www.typhoon-hil.com/best-paper-award/united-states/" target="_blank"><i class="fas fa-trophy"></i> Award</a>
+      <a class="pub-btn" href="{{ '/files/Typhoon US Awards 2026.pdf' | relative_url }}" target="_blank"><i class="fas fa-file-pdf"></i> Award PDF</a>{% endif %}
+    </div>
+    {% if has_abs %}
+    <div class="pub-abs" id="abs-{{ p.id }}" hidden>
+      <p>{{ p.abstract }}</p>
+      {% if p.ga %}<img loading="lazy" src="{{ p.ga | relative_url }}" alt="Graphical abstract: {{ p.title | escape }}">{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</article>
+{% endfor %}
+</div>
+{% endfor %}
+</section>
+{% endfor %}
 
+<p class="pubs-empty" id="pubs-empty" hidden>No publications match your search.</p>
+</div>
 
+<div class="pub-lightbox" id="pub-lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
+
+<script>
+(function () {
+  var q = document.getElementById('pubs-q'), count = document.getElementById('pubs-count'),
+      empty = document.getElementById('pubs-empty'), items = [].slice.call(document.querySelectorAll('.pub')),
+      f = { type: '', status: '' };
+  function apply() {
+    var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (el) {
+      var ok = (!f.type || el.dataset.type === f.type) && (!f.status || el.dataset.status === f.status) &&
+               words.every(function (w) { return el.dataset.q.indexOf(w) > -1; });
+      el.hidden = !ok; if (ok) shown++;
+    });
+    document.querySelectorAll('.pubs-year, .pubs-section').forEach(function (g) {
+      g.hidden = !g.querySelector('.pub:not([hidden])');
+    });
+    var filtering = words.length || f.type || f.status;
+    count.textContent = filtering ? 'Showing ' + shown + ' of ' + items.length : items.length + ' publications';
+    empty.hidden = shown > 0;
+  }
+  q.addEventListener('input', apply);
+  document.querySelectorAll('.pubs-chips').forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      g.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      f[g.dataset.filter] = b.dataset.v; apply();
+    });
+  });
+  document.querySelectorAll('[data-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = document.getElementById(b.dataset.toggle), open = t.hidden;
+      t.hidden = !open; b.setAttribute('aria-expanded', open); b.classList.toggle('on', open);
+    });
+  });
+  var lb = document.getElementById('pub-lightbox'); document.body.appendChild(lb);
+  document.querySelectorAll('.pub-thumb').forEach(function (b) {
+    b.addEventListener('click', function () { lb.querySelector('img').src = b.dataset.full; lb.hidden = false; });
+  });
+  lb.addEventListener('click', function () { lb.hidden = true; lb.querySelector('img').src = ''; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.hidden = true; });
+  apply();
+})();
+</script>
