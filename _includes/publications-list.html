@@ -108,8 +108,8 @@
     empty.hidden = shown > 0;
   }
   q.addEventListener('input', apply);
-  // Status buttons toggle on and off (click again to clear).
-  // Type is chosen with the tabs, which link to the sub-pages.
+  /* Status buttons toggle on and off (click again to clear).
+     Use block comments only: the live site joins each page into one line. */
   function paint() {
     document.querySelectorAll('.pubs-chips button').forEach(function (x) {
       var key = x.parentNode.dataset.filter, v = x.dataset.v;
