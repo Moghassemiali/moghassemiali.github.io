@@ -56,4 +56,4 @@ Efficient, compact, reliable, and grid-friendly power delivery for one of the fa
 
 ------
 
-See my [publications]({{ '/publications/' | relative_url }}) for details.
+See my [journal papers]({{ '/publications/journals/' | relative_url }}), [conference papers]({{ '/publications/conferences/' | relative_url }}), and [books/book chapters]({{ '/publications/books/' | relative_url }}) for details.
