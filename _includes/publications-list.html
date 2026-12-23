@@ -12,12 +12,14 @@
 <p class="pubs-summary">You can also find my papers on <a href="{{ site.author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>.</p>
 
 <div class="pubs-toolbar">
+  {% unless include.type %}
   <nav class="pubs-tabs" aria-label="Publication type">
     <a href="{{ '/publications/' | relative_url }}"{% unless include.type %} class="on" aria-current="page"{% endunless %}>All</a>
     <a href="{{ '/publications/journals/' | relative_url }}"{% if include.type == "journal" %} class="on" aria-current="page"{% endif %}>Journal Papers</a>
     <a href="{{ '/publications/conferences/' | relative_url }}"{% if include.type == "conference" %} class="on" aria-current="page"{% endif %}>Conference Papers</a>
     <a href="{{ '/publications/books/' | relative_url }}"{% if include.type == "book" %} class="on" aria-current="page"{% endif %}>Books/Book Chapters</a>
   </nav>
+  {% endunless %}
   <div class="pubs-search">
     <i class="fas fa-search"></i>
     <input type="search" id="pubs-q" placeholder="Search title, author, journal, year…" aria-label="Search publications">

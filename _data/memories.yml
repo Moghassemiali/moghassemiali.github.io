@@ -3,6 +3,7 @@
 # Each memory is one titled group with one or more photos:
 #
 # - title: "ECCE 2025"                     # required
+#   group: uwm                             # uwm | clemson (which drop-down page it appears on)
 #   place: "Philadelphia, PA"              # optional
 #   date: "Oct. 2025"                      # optional
 #   note: "One or two sentences."          # optional
@@ -11,6 +12,7 @@
 #       caption: "Short caption"           # optional
 
 - title: "ELECENG 362 - Electromechanical Energy Conversion"
+  group: uwm
   place: "Lubar Hall, University of Wisconsin-Milwaukee, Milwaukee, WI"
   date: "December 2026"
   photos:
@@ -18,6 +20,7 @@
       caption: "ELECENG 362 class, Fall '26"
 
 - title: "GRAPES Fall IAB Meeting"
+  group: uwm
   place: "Fayetteville, AR"
   date: "November 2026"
   note: "GRAPES Fall IAB meeting."
@@ -28,6 +31,7 @@
       caption: "Dr. Cuzner presenting our research"
       
 - title: "UWM Employee Excellence Awards Ceremony"
+  group: uwm
   place: "UWM Student Union Ballroom, Milwaukee, WI"
   date: "October 2026"
   photos:
@@ -35,6 +39,7 @@
       caption: "Dr. Cuzner received the Senior Faculty Award"
 
 - title: "Visit to G&W Electric"
+  group: uwm
   place: "Bolingbrook, IL"
   date: "May 2026"
   photos:
@@ -44,6 +49,7 @@
       caption: "SEES team meets G&W Electric team"
 
 - title: "ELECENG 362 - Electromechanical Energy Conversion"
+  group: uwm
   place: "Lubar Hall, University of Wisconsin-Milwaukee, Milwaukee, WI"
   date: "May 2026"
   photos:
@@ -51,6 +57,7 @@
       caption: "ELECENG 362 class, Spring '26"
 
 - title: "Visit to Eaton"
+  group: uwm
   place: "Thomas A. Edison Technical Center Power Test Laboratory, Franksville, WI"
   date: "May 2026"
   photos:
@@ -58,6 +65,7 @@
       caption: "Touring the lab with SEES team at Eaton"
 
 - title: "GRAPES Fall IAB Meeting"
+  group: uwm
   place: "Fayetteville, AR"
   date: "November 2025"
   note: "GRAPES Fall IAB meeting and the MUSiC grand opening."
@@ -68,6 +76,7 @@
       caption: "MUSiC Grand Opening"
 
 - title: "IEEE ECCE Conference 2025"
+  group: uwm
   place: "Philadelphia, PA"
   date: "October 2025"
   note: "2025 IEEE Energy Conversion Conference and Expo."
@@ -78,6 +87,7 @@
       caption: "In front of the ECCE sponsor wall"
 
 - title: "U.S. Navy Admiral Visit to SEES-UWM"
+  group: uwm
   place: "Center for Sustainable Electrical Energy Systems (SEES), University of Wisconsin-Milwaukee, Milwaukee, WI"
   date: "June 2025"
   photos:
@@ -87,6 +97,7 @@
       caption: "With the SEES team"
 
 - title: "IEEE ESTS 2025"
+  group: uwm
   place: "Old Town Alexandria, VA"
   date: "August 2025"
   note: "Presented two papers at the 2025 IEEE Electric Ship Technologies Symposium (ESTS)."
@@ -99,6 +110,7 @@
       caption: "At ESTS 2025"
 
 - title: "RT-COOLs Gatherings"
+  group: clemson
   place: "Clemson University, Clemson, SC"
   date: "2022--2025"
   photos:
@@ -110,6 +122,7 @@
       caption: "Dr. Papari's birhtday - potluck with the RT-COOLs - January 2023"
 
 - title: "Doctoral Hooding Ceremony"
+  group: clemson
   place: "Littlejohn Coliseum, Clemson University, Clemson, SC"
   date: "May 2025"
   photos:
@@ -125,6 +138,7 @@
       caption: "Hooding ceremony"
 
 - title: "Outstanding Graduate Researcher Award - Clemson Graduate School"
+  group: clemson
   place: "Clyde V. Madren Center’s Owen Pavilion, Clemson University, Clemson, SC"
   date: "May 2025"
   note: "University-wide award"
@@ -135,6 +149,7 @@
       caption: "Graduate School award recipients"
 
 - title: "Outstanding Graduate Researcher Award - Holcombe ECE Department"
+  group: clemson
   place: "Holcombe Department of Electrical and Computer Engineering, Clemson University, Clemson, SC"
   date: "April 2025"
   note: "Department-wide award"
@@ -147,6 +162,7 @@
       caption: "After the ECE awards ceremony"
 
 - title: "Ph.D. Defense"
+  group: clemson
   place: "Holcombe Department of Electrical and Computer Engineering, Clemson University, Clemson, SC"
   date: "April 2025"
   note: "Defended my dissertation."
@@ -155,6 +171,7 @@
       caption: "After my final Ph.D. defense"
 
 - title: "ONR PEPDS Annual Research Meeting"
+  group: clemson
   place: "Universty of South Carolina, Columbia, SC"
   date: "October 2023"
   note: "Attended our ONR PEPDS annual research meeting."
@@ -167,6 +184,7 @@
       caption: "Dinner with RT-COOLs"
 
 - title: "IEEE ICDCM 2024"
+  group: clemson
   place: "Columbia, SC"
   date: "August 2024"
   note: "Presented our papers at 2024 IEEE International Conference on DC Microgrids (ICDCM)."
@@ -175,6 +193,7 @@
       caption: "Lecture presentation at ICDCM 2024"
       
 - title: "IEEE ITEC 2024"
+  group: clemson
   place: "Rosemont, IL"
   date: "June 2024"
   note: "Presented our papers at 2024 IEEE Transportation Electrification Conference and Expo (ITEC)."
@@ -189,6 +208,7 @@
       caption: "Lecture presentation at ITEC 2024"
   
 - title: "IEEE ESTS 2023"
+  group: clemson
   place: "Old Town Alexandria, VA"
   date: "August 2023"
   note: "Presented my paper at the 2023 IEEE Electric Ship Technologies Symposium (ESTS)."
@@ -199,6 +219,7 @@
       caption: "Presenting at ESTS 2023"
   
 - title: "VIPR-GS Annual Meeting"
+  group: clemson
   place: "Clemson University’s International Center for Automotive Research (CU-ICAR), Clemson University, Greenville, SC"
   date: "March 2023"
   photos:

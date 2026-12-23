@@ -32,6 +32,11 @@ main:
 
   - title: "Memories"
     url: /memories/
+    children:
+      - title: "University of Wisconsin–Milwaukee"
+        url: /memories/uwm/
+      - title: "Clemson University"
+        url: /memories/clemson/
 
   #- title: "Contact"
     #url: /contact/
