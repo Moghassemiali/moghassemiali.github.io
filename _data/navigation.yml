@@ -16,6 +16,13 @@ main:
     
   - title: "Publications"
     url: /publications/
+    children:
+      - title: "Journal Papers"
+        url: /publications/journals/
+      - title: "Conference Papers"
+        url: /publications/conferences/
+      - title: "Books/Book Chapters"
+        url: /publications/books/
 
   - title: "Presentations"
     url: /presentations/
