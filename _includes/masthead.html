@@ -15,7 +15,7 @@
             {% endif %}
             {% if link.children %}
             <li class="masthead__menu-item has-sub">
-              <a {% if link.url %}href="{{ domain }}{{ link.url }}"{% else %}role="button" tabindex="0"{% endif %} aria-haspopup="true">{{ link.title }} <i class="fas fa-caret-down" aria-hidden="true"></i></a>
+              <a {% if link.url %}href="{{ domain }}{{ link.url }}"{% else %}role="button" tabindex="0" aria-expanded="false"{% endif %} aria-haspopup="true">{{ link.title }} <i class="fas fa-caret-down" aria-hidden="true"></i></a>
               <ul class="sub-menu">
                 {% for child in link.children %}<li><a href="{{ domain }}{{ child.url }}">{{ child.title }}</a></li>
                 {% endfor %}
@@ -34,3 +34,31 @@
     </div>
   </div>
 </div>
+
+<script>
+  /* Menu headings with a drop-down (Publications, Memories): tapping or
+     pressing Enter opens and closes their options. This is what makes them
+     work in the phone menu, where there is no hover. Block comments only:
+     the live site joins each page into one line. */
+  (function () {
+    var nav = document.getElementById('site-nav');
+    function close(except) {
+      nav.querySelectorAll('.has-sub.open').forEach(function (li) {
+        if (li !== except) { li.classList.remove('open'); li.firstElementChild.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+    nav.addEventListener('click', function (e) {
+      var a = e.target.closest('.has-sub > a:not([href])');
+      if (!a) return;
+      e.preventDefault();
+      var li = a.parentNode, open = !li.classList.contains('open');
+      close(li);
+      li.classList.toggle('open', open);
+      a.setAttribute('aria-expanded', open);
+    });
+    nav.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && e.target.matches('.has-sub > a:not([href])')) { e.preventDefault(); e.target.click(); }
+    });
+    document.addEventListener('click', function (e) { if (!nav.contains(e.target)) close(null); });
+  })();
+</script>
