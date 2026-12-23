@@ -14,8 +14,7 @@ main:
   - title: "Funding"
     url: /funding/
     
-  - title: "Publications"
-    url: /publications/
+  - title: "Publications"   # menu heading only; opens the drop-down
     children:
       - title: "Journal Papers"
         url: /publications/journals/
@@ -30,8 +29,7 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  - title: "Memories"
-    url: /memories/
+  - title: "Memories"   # menu heading only; opens the drop-down
     children:
       - title: "University of Wisconsin–Milwaukee"
         url: /memories/uwm/

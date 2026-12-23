@@ -1,4 +1,4 @@
-# Publications shown on /publications/ (newest first within each type).
+# Publications shown on /publications/journals/, /conferences/ and /books/ (newest first).
 # Fields: id, type (journal | conference | book), year, authors, title, venue,
 # details (volume/pages/etc.), status (optional: Under Review, In Prep., Accepted,
 # Early Access), link (DOI or URL), abstract, ga (graphical abstract image),
