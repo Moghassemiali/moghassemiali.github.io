@@ -296,7 +296,12 @@ html[data-theme="dark"] .author__urls .fa-linkedin, html[data-theme="dark"] .aut
 .greedy-nav .visible-links .sub-menu a { margin: 0; padding: 0.45rem 1rem; white-space: nowrap; font-size: 0.9em; }
 .greedy-nav .visible-links .sub-menu a:before { display: none; }
 .greedy-nav .visible-links .sub-menu a:hover { background: var(--global-border-color); }
-/* In the narrow-screen (hamburger) menu, show the sub-items indented underneath */
-.greedy-nav .hidden-links .has-sub > a .fa-caret-down { display: none; }
-.greedy-nav .hidden-links .sub-menu { padding: 0 0 0.3em; }
+.greedy-nav .visible-links .has-sub.open > .sub-menu { display: block; }
+.greedy-nav .has-sub > a .fa-caret-down { transition: transform 0.2s; }
+.greedy-nav .has-sub.open > a .fa-caret-down { transform: rotate(180deg); }
+/* In the narrow-screen (hamburger) menu, sub-items stay folded until the heading is tapped */
+.greedy-nav .hidden-links .has-sub > a { display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+.greedy-nav .hidden-links .sub-menu { display: none; padding: 0 0 0.3em; }
+.greedy-nav .hidden-links .has-sub.open > .sub-menu { display: block; }
 .greedy-nav .hidden-links .sub-menu a { padding: 6px 20px 6px 34px; font-size: 0.85em; opacity: 0.85; }
+.greedy-nav .hidden-links { min-width: 17em; }
