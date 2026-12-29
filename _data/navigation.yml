@@ -31,7 +31,7 @@ main:
 
   - title: "Memories"   # menu heading only; opens the drop-down
     children:
-      - title: "University of Wisconsin–Milwaukee"
+      - title: "UW–Milwaukee"
         url: /memories/uwm/
       - title: "Clemson University"
         url: /memories/clemson/
